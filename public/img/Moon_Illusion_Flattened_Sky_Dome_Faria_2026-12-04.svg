@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" role="img" aria-labelledby="title desc">
+<title id="title">A Flattened Sky, and Two Moons of the Same Width</title>
+<desc id="desc">An observer stands under a dotted true semicircle and a lower, flattened perceived sky. Two Moon disks of equal size sit on the flattened sky, one on the horizon and one overhead. The horizon Moon is judged farther, so the same width is seen as a larger Moon. The disks are enlarged for the drawing.</desc>
+<rect width="760" height="560" fill="#fbf8f2"/>
+<text x="40" y="38" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" font-weight="700" fill="#22201c">A Flattened Sky, and Two Moons of the Same Width</text>
+<text x="40" y="62" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="14.5" fill="#6b645a">The two disks are the same size. They are enlarged for the drawing.</text>
+
+<path d="M48 418 H712" fill="none" stroke="#22201c" stroke-width="1.2"/>
+
+<path d="M150 418 L158 392 L166 418" fill="none" stroke="#6b645a" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M172 418 L180 398 L188 418" fill="none" stroke="#6b645a" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M198 418 V402 H220 V418" fill="none" stroke="#6b645a" stroke-width="1.15"/>
+<path d="M198 402 L209 392 L220 402" fill="none" stroke="#6b645a" stroke-width="1.15" stroke-linejoin="round"/>
+
+<path d="M80 418 A300 300 0 0 1 680 418" fill="none" stroke="#cfc6b6" stroke-width="1.35" stroke-dasharray="5 6"/>
+<text x="560" y="132" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="13" fill="#6b645a">true sky, a hemisphere</text>
+
+<path d="M80 418 A300 168 0 0 1 680 418" fill="none" stroke="#7a4b1e" stroke-width="2.2"/>
+<text x="500" y="368" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="13" fill="#7a4b1e">perceived sky, a flattened dome</text>
+
+<circle cx="380" cy="400" r="7" fill="#22201c"/>
+<path d="M380 407 V418" stroke="#22201c" stroke-width="1.6"/>
+<text x="380" y="438" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="13.5" text-anchor="middle" fill="#22201c">observer</text>
+
+<path d="M380 400 L128 372" fill="none" stroke="#e6dfd2" stroke-width="1"/>
+<path d="M380 400 L380 250" fill="none" stroke="#e6dfd2" stroke-width="1"/>
+
+<!-- Horizon moon a little farther from the left labels -->
+<circle cx="118" cy="372" r="17" fill="#fbf8f2" stroke="#7a4b1e" stroke-width="2"/>
+<circle cx="113" cy="367" r="3.6" fill="#e6dfd2"/>
+<circle cx="124" cy="376" r="2.2" fill="#e6dfd2"/>
+<path d="M92 355 V389" stroke="#22201c" stroke-width="1.1"/>
+<path d="M89 355 H95" stroke="#22201c" stroke-width="1.1"/>
+<path d="M89 389 H95" stroke="#22201c" stroke-width="1.1"/>
+<text x="40" y="358" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="14" font-weight="700" fill="#7a4b1e">horizon Moon</text>
+<text x="40" y="376" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="13" fill="#6b645a">feels farther,</text>
+<text x="40" y="392" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="13" fill="#6b645a">looks larger</text>
+
+<circle cx="380" cy="250" r="17" fill="#fbf8f2" stroke="#7a4b1e" stroke-width="2"/>
+<circle cx="375" cy="245" r="3.6" fill="#e6dfd2"/>
+<circle cx="386" cy="254" r="2.2" fill="#e6dfd2"/>
+<path d="M356 233 V267" stroke="#22201c" stroke-width="1.1"/>
+<path d="M353 233 H359" stroke="#22201c" stroke-width="1.1"/>
+<path d="M353 267 H359" stroke="#22201c" stroke-width="1.1"/>
+<text x="406" y="246" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="14" font-weight="700" fill="#7a4b1e">Moon overhead</text>
+<text x="406" y="264" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="13" fill="#6b645a">feels closer, looks smaller</text>
+
+<text x="40" y="488" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="14.5" fill="#22201c">One leading idea: the sky feels like a flattened dome, so the horizon feels farther than the zenith.</text>
+<text x="40" y="512" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="13.5" fill="#6b645a">Trees and rooftops can add to the effect. The idea is old, and it is not a settled account.</text>
+<text x="40" y="536" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="13" fill="#6b645a">Faria  ·  December 4, 2026</text>
+</svg>

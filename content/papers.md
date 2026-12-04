@@ -122,6 +122,10 @@ Printed lessons and plates, grouped with the topic each one belongs to. The comp
 
 - [Marcus Aurelius Quotes, Checked Against Meditations](/topics/143-marcus-aurelius-quotes-checked-against-meditations/): [lesson PDF](/downloads/Marcus_Aurelius_Quotes_Checked_Against_Meditations_Faria_2026-11-27.pdf). Twelve popular lines checked against Casaubon (1634), Long (1862), and Haines (1916). One is spurious. Sources and live links are at the end of the PDF.
 
+## 4 December 2026
+
+- [The Moon Illusion and the Orange Moon](/topics/144-the-moon-illusion-and-the-orange-moon/): [lesson PDF](/downloads/Moon_Illusion_and_Orange_Moon_Faria_Lesson_2026-12-04.pdf). The morning review, why the horizon Moon is not magnified by the air, the flattened-sky idea and two field tests, and why the low Moon looks orange: about 38 air masses at the true horizon, with dust and smoke as a deepening, not the main cause. Sources and the air-mass table are in the PDF.
+
 ## Complete binder
 
 [Complete lessons binder (PDF)](/downloads/Franzen_Complete_Lessons_Binder.pdf). 458 pages. 72 topics and 37 papers, assembled before the later 8 November lessons. Those later pages, including Picard, Tycho, the mathematics lessons, and the historical lessons added with them, are on the site and are not in this file. The binder has not been rebuilt. The separate lesson PDFs on this page stay as they are.
