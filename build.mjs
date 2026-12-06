@@ -99,7 +99,7 @@ const page = (title, main, depth = 0) => {
 <form method="dialog"><button>Close</button></form></dialog>
 <main>${main}</main><footer>Faria · a learning log</footer>
 <script>document.getElementById("help-btn").onclick=()=>document.getElementById("help").showModal();document.getElementById("theme-btn").onclick=()=>{const d=document.documentElement,n=(d.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark"?"light":"dark";d.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}}</script>
-<script src="${r}js/text-size.js" defer></script><script src="${r}js/feedback.js" defer></script></body></html>`;
+<script src="${r}js/text-size.js" defer></script><script src="${r}js/feedback.js" defer></script><script src="${r}js/lightbox.js" defer></script></body></html>`;
 };
 const write = (p, html) => { const f = path.join(OUT, p, "index.html"); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 const tagLinks = (tags, r) => `<ul class="tags">${tags.map(t => `<li><a href="${r}tags/${t}/">${t}</a></li>`).join("")}</ul>`;
