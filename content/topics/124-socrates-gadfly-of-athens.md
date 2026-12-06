@@ -42,6 +42,7 @@ He wrote nothing. What lasted is a habit of asking whether we know what we think
 ## Go Deeper
 
 - [The full lesson (PDF)](/downloads/Socrates_Gadfly_of_Athens_Faria_Lesson_2026-11-24.pdf): his life and method, the trial, the refusal to escape, the last words, the *Republic* cycle, six questions, and the problem of the sources.
+- [Socrates: Courage, the Trial, and the Cup](../146-socrates-courage-trial-and-death/), a 5 December 2026 session on Jeff's definitions of courage, the *Laches*, and the trial.
 - [Delphi and the Oracle](../40-delphi-and-the-oracle/), on the sanctuary where Chaerephon asked his question, and on "Know thyself."
 - [Ancient Greek Religion](../41-ancient-greek-religion/), on the city's gods, the world of the impiety charge.
 - [Notes from Underground](../121-notes-from-underground/), whose narrator cannot stop questioning the ideas he is offered, and himself. He is bitter, not searching, but the habit of turning a claim over until it cracks is kin to the elenchus.

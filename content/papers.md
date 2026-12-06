@@ -131,6 +131,8 @@ Printed lessons and plates, grouped with the topic each one belongs to. The comp
 
 - [Kahneman and Tversky: Heuristics and Biases](/topics/145-kahneman-tversky-heuristics-and-biases/): [lesson PDF](/downloads/Kahneman_Tversky_Heuristics_and_Biases_Faria_Lesson_2026-12-05.pdf). The web page is the short lesson from the 4–5 December conversation, in the order the ideas were taught, with Jeff's answers. The PDF is the deep dive: the two systems and the bat-and-ball problem, anchoring, the Linda problem, availability, loss aversion, the school of thought, framing — with the 90 percent survival / 10 percent mortality surgery figure as the centerpiece — and regression to the mean. Sources and the checked numbers are in the PDF.
 
+- [Socrates: Courage, the Trial, and the Cup](/topics/146-socrates-courage-trial-and-death/): [lesson PDF](/downloads/Socrates_Courage_Trial_and_Death_Faria_Lesson_2026-12-05.pdf). The web page is the short lesson from the 5 December conversation, with Jeff's definitions of courage quoted. The PDF is the deep dive: the *Laches*, the trial and the votes with the sources named, the delay and the refusal to escape, the last words, David's *The Death of Socrates*, and King's three citations in the *Letter from Birmingham Jail*.
+
 ## Complete binder
 
 [Complete lessons binder (PDF)](/downloads/Franzen_Complete_Lessons_Binder.pdf). 458 pages. 72 topics and 37 papers, assembled before the later 8 November lessons. Those later pages, including Picard, Tycho, the mathematics lessons, and the historical lessons added with them, are on the site and are not in this file. The binder has not been rebuilt. The separate lesson PDFs on this page stay as they are.

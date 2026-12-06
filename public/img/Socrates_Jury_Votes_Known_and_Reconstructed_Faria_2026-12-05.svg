@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450" role="img" aria-labelledby="tt td">
+<title id="tt">The jury votes of 399 BCE: what is known, and what is reconstructed</title>
+<desc id="td">Plato says that a switch of thirty votes would have acquitted Socrates. Two reconstructions of the guilt vote are shown: about 280 to 220 if the jury numbered 500, and about 280 to 221 if it numbered 501. The penalty-vote numbers come only from Diogenes Laertius, writing about 500 years later, and are labeled as such.</desc>
+<rect width="840" height="450" fill="#fbf8f2"/>
+<text x="40" y="28" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="20" fill="#22201c" font-weight="700">The Jury Votes of 399 BCE</text>
+<text x="40" y="48" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12.5" fill="#6b645a">What Plato tells us, and what later writers added. Rust is the vote to convict or to sentence; tan is the vote the other way.</text>
+<text x="40" y="82" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#7a4b1e" font-weight="700">What Plato gives</text>
+<text x="40" y="102" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13.5" fill="#22201c">Apology 36a: if thirty votes had gone the other way, he would have been acquitted.</text>
+<text x="40" y="120" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13.5" fill="#22201c">No raw tally is preserved, and the jury may have been 500 or 501.</text>
+<text x="40" y="154" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#7a4b1e" font-weight="700">Guilt vote, reconstructed from that margin</text>
+<text x="40" y="174" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12" fill="#6b645a">Assuming 500 jurors. A switch of 30 votes yields a 250–250 tie, which would acquit.</text>
+<rect x="40" y="184" width="425.6" height="28" fill="#7a4b1e"/>
+<rect x="465.6" y="184" width="334.4" height="28" fill="#c4a574"/>
+<text x="252.8" y="203" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12.5" fill="#fbf8f2" text-anchor="middle">about 280  guilty</text>
+<text x="632.8" y="203" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12.5" fill="#22201c" text-anchor="middle">about 220  acquit</text>
+<text x="40" y="236" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12" fill="#6b645a">Assuming 501 jurors. A switch of 30 votes yields 250–251, also an acquittal.</text>
+<rect x="40" y="244" width="424.8" height="28" fill="#7a4b1e"/>
+<rect x="464.8" y="244" width="335.2" height="28" fill="#c4a574"/>
+<text x="252.4" y="263" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12.5" fill="#fbf8f2" text-anchor="middle">about 280  guilty</text>
+<text x="632.4" y="263" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12.5" fill="#22201c" text-anchor="middle">about 221  acquit</text>
+<text x="40" y="302" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#7a4b1e" font-weight="700">Penalty vote</text>
+<text x="40" y="322" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13.5" fill="#22201c">Death was chosen. Plato and Xenophon do not give the numbers.</text>
+<text x="40" y="342" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13.5" fill="#22201c">Diogenes Laertius, Lives 2.42, writing in the third century CE, says eighty more</text>
+<text x="40" y="360" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13.5" fill="#22201c">jurors voted for death than had voted guilty.</text>
+<text x="40" y="386" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12" fill="#6b645a">If the 500-juror reconstruction is used, that later figure would be 360 to 140. It cannot be checked</text>
+<text x="40" y="402" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12" fill="#6b645a">against a contemporary source, so it is not drawn as a bar.</text>
+<text x="40" y="432" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12" fill="#6b645a" font-style="italic">Sources: Plato, Apology 36a–b; Diogenes Laertius 2.42. The 280–220 and 280–221 splits are reconstructions, not recorded counts.</text>
+</svg>

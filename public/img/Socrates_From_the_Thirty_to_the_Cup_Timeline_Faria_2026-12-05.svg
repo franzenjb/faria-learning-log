@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="280" viewBox="0 0 840 280" role="img" aria-labelledby="tt td">
+<title id="tt">From the Thirty to the Cup, 404 to 399 BCE</title>
+<desc id="td">A linear timeline from 404 BCE, when Athens lost the Peloponnesian War and the Thirty Tyrants took power, to the trial of Socrates in 399 and his death about thirty days later, after the sacred ship returned from Delos.</desc>
+<rect width="840" height="280" fill="#fbf8f2"/>
+<text x="40" y="28" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="20" fill="#22201c" font-weight="700">From the Thirty to the Cup, 404 to 399 BCE</text>
+<text x="40" y="50" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12.5" fill="#6b645a">A linear scale in years. The last two marks both fall in 399; the gap between them is the wait for the sacred ship, which Xenophon puts at thirty days.</text>
+<line x1="40" y1="150" x2="800" y2="150" stroke="#7a4b1e" stroke-width="1.6"/>
+<line x1="202.9" y1="146" x2="202.9" y2="154" stroke="#d9cfbf" stroke-width="1"/>
+<line x1="311.4" y1="146" x2="311.4" y2="154" stroke="#d9cfbf" stroke-width="1"/>
+<line x1="420.0" y1="146" x2="420.0" y2="154" stroke="#d9cfbf" stroke-width="1"/>
+<text x="420.0" y="170" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="9.5" fill="#8a8278" text-anchor="middle">402</text>
+<line x1="528.6" y1="146" x2="528.6" y2="154" stroke="#d9cfbf" stroke-width="1"/>
+<text x="528.6" y="170" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="9.5" fill="#8a8278" text-anchor="middle">401</text>
+<line x1="637.1" y1="146" x2="637.1" y2="154" stroke="#d9cfbf" stroke-width="1"/>
+<text x="637.1" y="170" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="9.5" fill="#8a8278" text-anchor="middle">400</text>
+<line x1="745.7" y1="146" x2="745.7" y2="154" stroke="#d9cfbf" stroke-width="1"/>
+<line x1="186.6" y1="150" x2="186.6" y2="132" stroke="#7a4b1e" stroke-width="1.4"/>
+<circle cx="186.6" cy="150" r="3.2" fill="#7a4b1e"/>
+<text x="186.6" y="88" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="10.5" fill="#7a4b1e" text-anchor="start" font-weight="700">404</text>
+<text x="186.6" y="106" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#22201c" text-anchor="start">Athens loses the war;</text>
+<text x="186.6" y="122" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#22201c" text-anchor="start">the Thirty Tyrants</text>
+<line x1="311.4" y1="150" x2="311.4" y2="168" stroke="#7a4b1e" stroke-width="1.4"/>
+<circle cx="311.4" cy="150" r="3.2" fill="#7a4b1e"/>
+<text x="311.4" y="190" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="10.5" fill="#7a4b1e" text-anchor="middle" font-weight="700">403</text>
+<text x="311.4" y="208" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#22201c" text-anchor="middle">Democracy restored;</text>
+<text x="311.4" y="224" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#22201c" text-anchor="middle">an amnesty for the civil war</text>
+<line x1="724.0" y1="150" x2="724.0" y2="132" stroke="#7a4b1e" stroke-width="1.4"/>
+<circle cx="724.0" cy="150" r="3.2" fill="#7a4b1e"/>
+<text x="724.0" y="88" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="10.5" fill="#7a4b1e" text-anchor="end" font-weight="700">399</text>
+<text x="724.0" y="106" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#22201c" text-anchor="end">The trial: guilty, then death.</text>
+<text x="724.0" y="122" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#22201c" text-anchor="end">The ship is already bound for Delos</text>
+<line x1="776.1" y1="150" x2="776.1" y2="168" stroke="#7a4b1e" stroke-width="1.4"/>
+<circle cx="776.1" cy="150" r="3.2" fill="#7a4b1e"/>
+<text x="776.1" y="190" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="10.5" fill="#7a4b1e" text-anchor="end" font-weight="700">about 30 days later</text>
+<text x="776.1" y="208" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#22201c" text-anchor="end">The ship returns.</text>
+<text x="776.1" y="224" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="13" fill="#22201c" text-anchor="end">Socrates drinks the hemlock</text>
+<text x="40" y="262" font-family="'Liberation Serif', 'Iowan Old Style', Palatino, Georgia, serif" font-size="12" fill="#6b645a" font-style="italic">Sources: Xenophon, Memorabilia 4.8.2 (thirty days); Plato, Phaedo 58a–c (a long wait; the ship was crowned the day before the trial).</text>
+</svg>
