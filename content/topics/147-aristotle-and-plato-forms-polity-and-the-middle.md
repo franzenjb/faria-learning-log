@@ -37,6 +37,16 @@ In Benjamin Jowett's translation of Book IV, chapter 11: "the one class cannot o
 
 ![Aristotle's six forms of government. Who rules is one axis; whether they rule for the common good or for themselves is the other. Kingship, aristocracy, and polity are the good forms; tyranny, oligarchy, and democracy — in his sense, mob rule — are their corrupt twins.](../../img/Aristotle_Six_Forms_of_Government_Faria_2026-12-06.svg)
 
+Jeff asked, "timocracy?" The word is built from the Greek *timē*, which means honor, and also worth or price — the assessed value of a thing.
+
+In Plato's *Republic* Book VIII, it means rule by honor-lovers, the Spartan warrior class. It is the first decline from his ideal city, which he calls aristocracy, the rule of the best. The chain then runs timocracy, oligarchy, democracy, tyranny. Each form rots into the next as people come to love the wrong thing: honor instead of wisdom, then money, then freedom without a limit. A short account of that cycle is already on [Socrates: The Gadfly of Athens](../124-socrates-gadfly-of-athens/).
+
+Aristotle uses the same word differently. In the *Nicomachean Ethics*, Book VIII, chapter 10, "timocratic" is another name for polity. Here *timē* is a property assessment: those who meet the qualification count as equals. Its corrupt twin is democracy. In the *Politics* he prefers the name polity, which is the form already on the table above.
+
+![Plato's decline of the city, Republic Book VIII: aristocracy, timocracy, oligarchy, democracy, tyranny. Aristotle uses the same word, timocracy, as another name for polity, a constitution based on a property assessment.](../../img/Plato_Republic_VIII_Decline_of_the_City_Faria_2026-12-06.svg)
+
+The two senses are easy to mix, because the word is the same. Plato is describing a fall from an ideal. Aristotle is naming a workable mixed government by how it qualifies citizens.
+
 John Adams cited Aristotle in his *Defence of the Constitutions* (1787). The American idea of mixed, checked government also draws on Polybius and Montesquieu; it is too simple to say the House, the Senate, and the President come straight from the *Politics*. The useful question remains: who rules, and for whom?
 
 ## The Heuristic, and "I Got Mine"
@@ -60,7 +70,7 @@ The optional deep dive is [Aristotle and Plato: Forms, Polity, and the Middle (P
 ## Two Questions
 
 1. When you build a map of disaster risk, is the map more real than the neighborhood, or less?
-2. If the comfortable begin to protect what is theirs, how would you tell a polity that is still ruling for the common good from one that has already drifted toward oligarchy?
+2. Of the two senses of timocracy — Plato's city of honor-lovers, or Aristotle's property-qualified polity — which sounds closer to America?
 
 ## The Last Word
 
@@ -70,6 +80,7 @@ Plato points up. Aristotle's hand is level. The useful habit is to start from wh
 
 - [The full lesson (PDF)](/downloads/Aristotle_and_Plato_Forms_Polity_and_the_Middle_Faria_Lesson_2026-12-06.pdf): the conversation at full length, the fresco and a detail of the two central figures, the six forms, the Pew figures, the checked quotations, and the sources.
 - [Socrates: Courage, the Trial, and the Cup](../146-socrates-courage-trial-and-death/), the lesson of the day before.
+- [Socrates: The Gadfly of Athens](../124-socrates-gadfly-of-athens/), which already has a short look at the cycle of governments in *Republic* Book VIII.
 - [Aristotle: Master of Those Who Know](../126-aristotle-master-of-those-who-know/), the earlier life, method, and errors.
 - [Aristotle's Doctrine of the Mean](../127-aristotle-doctrine-of-the-mean/), the next stop in this conversation.
 - [Kahneman and Tversky: Heuristics and Biases](../145-kahneman-tversky-heuristics-and-biases/), the heuristics Jeff reached for before answering.
@@ -82,6 +93,7 @@ Plato points up. Aristotle's hand is level. The useful habit is to start from wh
 - His school is credited, in ancient catalogues including Diogenes Laertius, with 158 constitutions; only the *Constitution of the Athenians* survives nearly complete. The biological works describe some hundreds of kinds of animals.
 - *Politics* Book IV: polity, a mixed rule anchored by a large middle class, is the best workable constitution for most cities. Books VII and VIII still sketch the ideal. Jowett, IV.11: "the one class cannot obey, and can only rule despotically; the other knows not how to command and must be ruled like slaves."
 - Six forms, tested by the common good versus the rulers' own interest: kingship/tyranny, aristocracy/oligarchy, polity/democracy (in his sense, mob rule).
+- *Timē* means honor, and also worth or price. In Plato's *Republic* Book VIII, timocracy is rule by honor-lovers (the Spartan model), the first decline from aristocracy; then oligarchy, democracy, and tyranny. In Aristotle's *Nicomachean Ethics* VIII.10, "timocratic" is another name for polity, based on a property assessment; its corrupt twin is democracy. Jeff asked about the word in this session.
 - John Adams cited Aristotle in his *Defence of the Constitutions* (1787). The American mixed constitution also draws on a longer tradition, including Polybius and Montesquieu.
 - Jeff, on answering the middle-class question: "Kahneman would show me the heuristic behind whatever I said — it was probably wrong." On the political risk: "might be that we would be more selfish — I got mine and want to protect."
 - Pew Research Center, 31 May 2024: share of Americans in middle-class households, 61 percent in 1971, 51 percent in 2023. Lower-income, 27 to 30 percent; upper-income, 11 to 19 percent. Middle-class means household income from two-thirds to double the median, after adjustment for household size.
@@ -90,7 +102,8 @@ Plato points up. Aristotle's hand is level. The useful habit is to start from wh
 
 - Raphael, *The School of Athens*, fresco, 1509–1511, Stanza della Segnatura, Apostolic Palace, Vatican. [Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg).
 - Later ancient biographies: the *Vita Marciana* and John Philoponus report that Plato called Aristotle "the mind of the school" (*ho nous tēs diatribēs*), and that when he was absent Plato said the mind was absent and the audience was deaf. These are late and anecdotal.
-- Benjamin Jowett, trans., [*Politics*](http://classics.mit.edu/Aristotle/politics.html), Book IV, chapter 11.
+- Benjamin Jowett, trans., [*Politics*](http://classics.mit.edu/Aristotle/politics.html), Book IV, chapter 11, and [*Republic*](http://classics.mit.edu/Plato/republic.html) Book VIII (timocracy, or timarchy, at 545b; the Spartan and Cretan model at 544c).
+- W. D. Ross, trans., *Nicomachean Ethics* VIII.10 (1160a31–b21): "that which is based on a property qualification, which it seems appropriate to call timocratic, though most people are wont to call it polity."
 - Diogenes Laertius, *Lives of Eminent Philosophers*, Book V, catalogue of Aristotle's works (158 constitutions).
 - [Pew Research Center, "The State of the American Middle Class," 31 May 2024](https://www.pewresearch.org/race-and-ethnicity/2024/05/31/the-state-of-the-american-middle-class/).
 - John Adams, *A Defence of the Constitutions of Government of the United States of America* (1787).

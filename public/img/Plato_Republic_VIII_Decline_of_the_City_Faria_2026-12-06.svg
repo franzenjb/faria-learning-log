@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-labelledby="t d">
+<title id="t">Plato's decline of the city, Republic Book VIII</title>
+<desc id="d">In Republic Book VIII, the ideal city, which Plato calls aristocracy, the rule of the best, declines first into timocracy, rule by honor-lovers, on the model of Sparta and Crete. Then comes oligarchy, then democracy, then tyranny. Each form rots into the next as people come to love the wrong thing: honor, money, or freedom without a limit. Aristotle uses the same word, timocracy, differently: in the Nicomachean Ethics it is another name for polity, based on a property assessment.</desc>
+<rect width="1100" height="420" fill="#fbf8f2"/>
+<style>text { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }</style>
+<text x="550" y="40" font-size="27" fill="#7a4b1e" text-anchor="middle" font-weight="700">Plato's Decline of the City</text>
+<text x="550" y="70" font-size="16.5" fill="#6b645a" text-anchor="middle">Republic Book VIII. Each form rots as people come to love the wrong thing.</text>
+<rect x="69.0" y="145" width="170" height="118" fill="none" stroke="#c4a574" stroke-width="1.2"/>
+<text x="154.0" y="181" font-size="18" fill="#22201c" text-anchor="middle" font-weight="700">Aristocracy</text>
+<text x="154.0" y="209" font-size="14.5" fill="#22201c" text-anchor="middle">loves wisdom</text>
+<text x="154.0" y="233" font-size="13" fill="#6b645a" text-anchor="middle">the rule of the best</text>
+<line x1="243.0" y1="204.0" x2="263.0" y2="204.0" stroke="#c4a574" stroke-width="1.4"/>
+<polyline points="256.0,199.0 263.0,204.0 256.0,209.0" fill="none" stroke="#c4a574" stroke-width="1.4"/>
+<rect x="267.0" y="145" width="170" height="118" fill="none" stroke="#c4a574" stroke-width="1.2"/>
+<text x="352.0" y="181" font-size="18" fill="#7a4b1e" text-anchor="middle" font-weight="700">Timocracy</text>
+<text x="352.0" y="209" font-size="14.5" fill="#22201c" text-anchor="middle">loves honor</text>
+<text x="352.0" y="233" font-size="13" fill="#6b645a" text-anchor="middle">Sparta, the warriors</text>
+<line x1="441.0" y1="204.0" x2="461.0" y2="204.0" stroke="#c4a574" stroke-width="1.4"/>
+<polyline points="454.0,199.0 461.0,204.0 454.0,209.0" fill="none" stroke="#c4a574" stroke-width="1.4"/>
+<rect x="465.0" y="145" width="170" height="118" fill="none" stroke="#c4a574" stroke-width="1.2"/>
+<text x="550.0" y="181" font-size="18" fill="#22201c" text-anchor="middle" font-weight="700">Oligarchy</text>
+<text x="550.0" y="209" font-size="14.5" fill="#22201c" text-anchor="middle">loves money</text>
+<text x="550.0" y="233" font-size="13" fill="#6b645a" text-anchor="middle">rule by the rich</text>
+<line x1="639.0" y1="204.0" x2="659.0" y2="204.0" stroke="#c4a574" stroke-width="1.4"/>
+<polyline points="652.0,199.0 659.0,204.0 652.0,209.0" fill="none" stroke="#c4a574" stroke-width="1.4"/>
+<rect x="663.0" y="145" width="170" height="118" fill="none" stroke="#c4a574" stroke-width="1.2"/>
+<text x="748.0" y="181" font-size="18" fill="#22201c" text-anchor="middle" font-weight="700">Democracy</text>
+<text x="748.0" y="209" font-size="14.5" fill="#22201c" text-anchor="middle">loves freedom</text>
+<text x="748.0" y="233" font-size="13" fill="#6b645a" text-anchor="middle">without a limit</text>
+<line x1="837.0" y1="204.0" x2="857.0" y2="204.0" stroke="#c4a574" stroke-width="1.4"/>
+<polyline points="850.0,199.0 857.0,204.0 850.0,209.0" fill="none" stroke="#c4a574" stroke-width="1.4"/>
+<rect x="861.0" y="145" width="170" height="118" fill="none" stroke="#c4a574" stroke-width="1.2"/>
+<text x="946.0" y="181" font-size="18" fill="#22201c" text-anchor="middle" font-weight="700">Tyranny</text>
+<text x="946.0" y="209" font-size="14.5" fill="#22201c" text-anchor="middle">loves power</text>
+<text x="946.0" y="233" font-size="13" fill="#6b645a" text-anchor="middle">a protector first</text>
+<text x="550" y="310" font-size="15.5" fill="#22201c" text-anchor="middle">Aristotle uses the same word differently. In the Ethics, timocracy is another name for polity:</text>
+<text x="550" y="334" font-size="15.5" fill="#22201c" text-anchor="middle">a constitution based on a property assessment. Its corrupt twin is democracy.</text>
+<text x="550" y="372" font-size="13" fill="#6b645a" text-anchor="middle">Plato, Republic Book VIII. The name timocracy, or timarchy, is at 545b; the Spartan and Cretan model at 544c.</text>
+<text x="550" y="394" font-size="13" fill="#6b645a" text-anchor="middle">Aristotle, Nicomachean Ethics VIII.10 (1160a31–b21), in W. D. Ross's translation.</text>
+</svg>

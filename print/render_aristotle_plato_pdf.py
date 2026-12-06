@@ -19,6 +19,7 @@ OUT = ROOT / "public" / "downloads" / "Aristotle_and_Plato_Forms_Polity_and_the_
 
 SVG_NAMES = [
     "Aristotle_Six_Forms_of_Government_Faria_2026-12-06.svg",
+    "Plato_Republic_VIII_Decline_of_the_City_Faria_2026-12-06.svg",
     "Pew_American_Middle_Class_Share_1971_2023_Faria_2026-12-06.svg",
 ]
 

@@ -135,7 +135,7 @@ Printed lessons and plates, grouped with the topic each one belongs to. The comp
 
 ## 6 December 2026
 
-- [Aristotle and Plato: Forms, Polity, and the Middle](/topics/147-aristotle-and-plato-forms-polity-and-the-middle/): [lesson PDF](/downloads/Aristotle_and_Plato_Forms_Polity_and_the_Middle_Faria_Lesson_2026-12-06.pdf). The web page is the short lesson from the 6 December conversation: Raphael's *School of Athens*, where truth lives, Aristotle's polity and the middle class, and Jeff's bridge to Kahneman — "I got mine and want to protect." The PDF is the deep dive, with the fresco and a detail of the two central figures, the six forms, the Pew figures, the checked quotations, and the sources.
+- [Aristotle and Plato: Forms, Polity, and the Middle](/topics/147-aristotle-and-plato-forms-polity-and-the-middle/): [lesson PDF](/downloads/Aristotle_and_Plato_Forms_Polity_and_the_Middle_Faria_Lesson_2026-12-06.pdf). The web page is the short lesson from the 6 December conversation: Raphael's *School of Athens*, where truth lives, Aristotle's polity and the middle class, the two senses of timocracy, and Jeff's bridge to Kahneman — "I got mine and want to protect." The PDF is the deep dive, with the fresco and a detail of the two central figures, the six forms, Plato's decline of the city, the Pew figures, the checked quotations, and the sources.
 
 ## Complete binder
 
