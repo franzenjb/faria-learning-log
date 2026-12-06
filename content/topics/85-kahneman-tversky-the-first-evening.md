@@ -53,6 +53,8 @@ On 20 November 2026 the conversation reached a later idea of Kahneman's, the pea
 
 On 26 November 2026 a refresher section was added, pairing classic fallacies with the heuristics and biases: [Logical Fallacies and Kahneman-Tversky Biases](../138-logical-fallacies-and-kahneman-tversky-biases/).
 
+On 4 and 5 December 2026 the conversation walked through the heuristics and biases in order, including Jeff's answers: [Kahneman and Tversky: Heuristics and Biases](../145-kahneman-tversky-heuristics-and-biases/).
+
 ## Sources
 - [Nobel Prize facts for Daniel Kahneman](https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/): born 5 March 1934 in Tel Aviv, died 27 March 2024, and the prize citation.
 - [Kahneman's own Nobel biographical](https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/): the collaboration with Tversky began in 1969.
@@ -72,3 +74,4 @@ On 26 November 2026 a refresher section was added, pairing classic fallacies wit
 - Whether the immediate answer is the one to trust was asked and not answered. A fast answer is not always wrong.
 - On the evening of 8 November 2026 the friendship, the shared questions, the heuristics, base rates, prospect theory, and confidence had not yet been studied. A refresher section was added on 26 November.
 - On 20 November 2026 the thread continued with the peak-end rule.
+- On 4 and 5 December 2026 the thread continued with a full heuristics-and-biases lesson, including Jeff's answers.

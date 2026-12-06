@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="380" viewBox="0 0 1100 380" role="img" aria-labelledby="t d">
+<title id="t">Heat and tornado fatalities</title>
+<desc id="d">The National Weather Service 30-year average is about 180 heat deaths a year and about 73 tornado deaths a year in the United States.</desc>
+<rect width="1100" height="380" fill="#fbf8f2"/>
+<style>text { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }</style>
+<text x="550" y="40" font-size="24" fill="#7a4b1e" text-anchor="middle" font-weight="700">The Quiet Killer and the Vivid One</text>
+<text x="550" y="68" font-size="16" fill="#6b645a" text-anchor="middle">National Weather Service 30-year average weather fatalities in the United States, per year.</text>
+<text x="200" y="150" font-size="16" fill="#22201c" text-anchor="start">Heat</text>
+<rect x="280" y="130" width="468.0" height="28" fill="#7a4b1e"/>
+<text x="762.0" y="152" font-size="28" fill="#7a4b1e" text-anchor="start" font-weight="700">180</text>
+<text x="200" y="220" font-size="16" fill="#22201c" text-anchor="start">Tornadoes</text>
+<rect x="280" y="200" width="189.8" height="28" fill="#7a4b1e" opacity="0.55"/>
+<text x="483.8" y="222" font-size="28" fill="#7a4b1e" text-anchor="start" font-weight="700">73</text>
+<text x="550" y="290" font-size="15" fill="#22201c" text-anchor="middle">Heat is quieter, so it feels rarer, even though it leads the Weather Service's own count.</text>
+<text x="550" y="328" font-size="13.5" fill="#6b645a" text-anchor="middle">Official 30-year averages, NWS 81-year list, 2025 edition. Storm Data counts, not death certificates.</text>
+</svg>

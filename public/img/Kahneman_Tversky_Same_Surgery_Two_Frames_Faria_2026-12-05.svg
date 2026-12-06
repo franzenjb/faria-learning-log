@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" role="img" aria-labelledby="t d">
+<title id="t">Same surgery, two frames</title>
+<desc id="d">A surgery with a 90 percent chance of surviving the operation is the same as a 10 percent chance of dying during it. In the 1982 study, the share who preferred radiation over surgery rose from 18 percent when the facts were framed as survival to 44 percent when they were framed as mortality.</desc>
+<rect width="1100" height="720" fill="#fbf8f2"/>
+<style>text { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }</style>
+<text x="550" y="44" font-size="27" fill="#7a4b1e" text-anchor="middle" font-weight="700">Same Surgery, Two Frames</text>
+<text x="550" y="74" font-size="16.5" fill="#6b645a" text-anchor="middle">Ninety percent survival is ten percent mortality. The facts do not change. The wording does.</text>
+<text x="280" y="175" font-size="76" fill="#7a4b1e" text-anchor="middle" font-weight="700">90%</text>
+<text x="280" y="210" font-size="18" fill="#22201c" text-anchor="middle">live through the operation</text>
+<text x="280" y="236" font-size="15" fill="#6b645a" text-anchor="middle" font-style="italic">the survival frame</text>
+<text x="820" y="175" font-size="76" fill="#7a4b1e" text-anchor="middle" font-weight="700">10%</text>
+<text x="820" y="210" font-size="18" fill="#22201c" text-anchor="middle">die during the operation</text>
+<text x="820" y="236" font-size="15" fill="#6b645a" text-anchor="middle" font-style="italic">the mortality frame</text>
+<line x1="410" y1="158" x2="690" y2="158" stroke="#c4a574" stroke-width="1"/>
+<text x="550" y="152" font-size="14" fill="#6b645a" text-anchor="middle">the same 100 people</text>
+<circle cx="331" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="359" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="387" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="415" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="443" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="471" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="499" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="527" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="555" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="583" cy="282" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="331" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="359" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="387" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="415" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="443" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="471" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="499" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="527" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="555" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="583" cy="310" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="331" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="359" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="387" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="415" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="443" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="471" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="499" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="527" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="555" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="583" cy="338" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="331" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="359" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="387" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="415" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="443" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="471" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="499" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="527" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="555" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="583" cy="366" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="331" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="359" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="387" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="415" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="443" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="471" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="499" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="527" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="555" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="583" cy="394" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="331" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="359" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="387" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="415" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="443" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="471" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="499" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="527" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="555" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="583" cy="422" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="331" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="359" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="387" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="415" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="443" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="471" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="499" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="527" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="555" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="583" cy="450" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="331" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="359" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="387" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="415" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="443" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="471" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="499" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="527" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="555" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="583" cy="478" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="331" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="359" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="387" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="415" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="443" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="471" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="499" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="527" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="555" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="583" cy="506" r="8" fill="none" stroke="#7a4b1e" stroke-width="1.5"/>
+<circle cx="331" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<circle cx="359" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<circle cx="387" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<circle cx="415" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<circle cx="443" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<circle cx="471" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<circle cx="499" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<circle cx="527" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<circle cx="555" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<circle cx="583" cy="534" r="8" fill="#7a4b1e" stroke="#7a4b1e" stroke-width="1.2"/>
+<text x="550" y="564" font-size="14.5" fill="#22201c" text-anchor="middle">Each circle is one person in a hundred. Open circles live through surgery. Filled circles do not.</text>
+<line x1="70" y1="588" x2="1030" y2="588" stroke="#e6dfd2" stroke-width="1"/>
+<text x="70" y="618" font-size="15" fill="#22201c" text-anchor="start">Who then preferred radiation over this surgery</text>
+<text x="548" y="618" font-size="13.5" fill="#6b645a" text-anchor="end">survival frame</text>
+<rect x="560" y="605" width="72" height="16" fill="#7a4b1e" opacity="0.8"/>
+<text x="642" y="619" font-size="18" fill="#7a4b1e" text-anchor="start" font-weight="700">18%</text>
+<text x="548" y="650" font-size="13.5" fill="#6b645a" text-anchor="end">mortality frame</text>
+<rect x="560" y="637" width="176" height="16" fill="#7a4b1e"/>
+<text x="746" y="651" font-size="18" fill="#7a4b1e" text-anchor="start" font-weight="700">44%</text>
+<text x="70" y="696" font-size="13" fill="#6b645a" text-anchor="start">McNeil, Pauker, Sox, and Tversky, New England Journal of Medicine, 1982. Percentages as later summarized by Kahneman.</text>
+</svg>

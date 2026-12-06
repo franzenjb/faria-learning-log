@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kahneman and Tversky: Heuristics and Biases</title>
+<style>
+@page {
+  size: letter;
+  margin: 0.62in 0.66in 0.58in 0.66in;
+  background: #fbf8f2;
+  @top-left { content: "Faria  ·  faria.jbf.com"; font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; color: #7a4b1e; }
+  @top-right { content: "jbf@jbf.com"; font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; color: #7a4b1e; }
+  @bottom-left { content: "A lesson from faria.jbf.com"; font-family: "Liberation Serif", Georgia, serif; font-size: 8.5pt; color: #6b645a; }
+  @bottom-right { content: counter(page) " / " counter(pages); font-family: "Liberation Serif", Georgia, serif; font-size: 8.5pt; color: #6b645a; }
+}
+html, body { background: #fbf8f2; }
+body { font-family: "Liberation Serif", Georgia, serif; font-size: 11.5pt; line-height: 1.42; color: #22201c; }
+h1 { font-family: "Liberation Serif", Georgia, serif; font-weight: normal; font-size: 22pt; line-height: 1.15; color: #7a4b1e; margin: 0 0 0.12in; }
+h2 { font-family: "Liberation Serif", Georgia, serif; font-weight: normal; font-size: 15pt; line-height: 1.25; color: #7a4b1e; margin: 0.16in 0 0.06in; break-after: avoid; }
+h3 { font-family: "Liberation Serif", Georgia, serif; font-weight: normal; font-size: 13pt; color: #7a4b1e; margin: 0.12in 0 0.04in; break-after: avoid; }
+p { margin: 0 0 0.08in; }
+ul, ol { margin: 0.04in 0 0.10in; padding-left: 0.22in; }
+li { margin: 0.04in 0; }
+a { color: #7a4b1e; text-decoration: none; }
+.kicker { font-family: "Liberation Serif", Georgia, serif; font-size: 10pt; color: #6b645a; margin: 0 0 0.08in; }
+figure { margin: 0.08in 0 0.02in; break-inside: avoid; }
+figure img { width: 100%; height: auto; display: block; }
+figure img.wide { max-height: 5.4in; object-fit: contain; }
+figure img.mid { max-height: 4.0in; object-fit: contain; }
+figure img.short { max-height: 3.15in; object-fit: contain; }
+p.cap { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; color: #6b645a; margin: 0 0 0.10in; break-before: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 0.06in 0 0.12in; font-size: 10.5pt; break-inside: avoid; }
+th, td { border-bottom: 0.4pt solid #e6dfd2; text-align: left; padding: 0.04in 0.06in; vertical-align: top; }
+th { color: #7a4b1e; font-weight: normal; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.keep { break-inside: avoid; }
+.sources { break-inside: auto; }
+.sources p { font-size: 10pt; line-height: 1.32; margin: 0 0 0.04in; }
+blockquote { margin: 0.06in 0 0.10in 0.14in; padding: 0 0 0 0.12in; border-left: 1.5pt solid #c4a574; color: #22201c; }
+blockquote p { margin: 0; font-size: 11pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+<p class="kicker">faria.jbf.com · jbf@jbf.com · <a href="https://faria.jbf.com/topics/145-kahneman-tversky-heuristics-and-biases/">https://faria.jbf.com/topics/145-kahneman-tversky-heuristics-and-biases/</a></p>
+<h1>Kahneman and Tversky: Heuristics and Biases</h1>
+<p>A deep dive for the lesson of 4 and 5 December 2026. The web page is the short version. This sheet keeps the session in the order the ideas were taught, with the answers Jeff gave, then adds the studies, the figures, and the numbers that were checked.</p>
+<p>The thread began on 8 November 2026, in <a href="https://faria.jbf.com/topics/85-kahneman-tversky-the-first-evening/">the note of one evening</a>. A refresher path already sits on the site: <a href="https://faria.jbf.com/topics/138-logical-fallacies-and-kahneman-tversky-biases/">Logical Fallacies and Kahneman-Tversky Biases</a>.</p>
+<p>Jeff called one example the best of the evening: a surgery described as a 90 percent chance of survival, or as a 10 percent chance of dying. They are the same fact. The wording still changes the choice. That figure is the centerpiece of the framing section.</p>
+
+<h2>Two Systems, and a Bat and a Ball</h2>
+<p>Daniel Kahneman (1934–2024) and Amos Tversky (1937–1996) began their long collaboration in 1969. In Jerusalem around 1970 they spent hours talking and laughing about their own bad guesses. Their later work describes two systems of the mind. System 1 is fast, automatic, and full of feeling. System 2 is slow, careful, and lazy. Most of the time System 1 answers and System 2 just signs off. The labels “System 1” and “System 2” were proposed by Keith Stanovich and Richard West in 2000. Kahneman adopted them in <em>Thinking, Fast and Slow</em> (2011).</p>
+<p>A famous check: a bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much does the ball cost?</p>
+<p>Jeff’s first answer was 10 cents. That is the answer System 1 gives. It is wrong. If the ball cost 10 cents, the bat would cost $1.10, and together they would come to $1.20. The prices that work are a ball at 5 cents and a bat at $1.05.</p>
+<p>The puzzle is Shane Frederick’s, the first item of the Cognitive Reflection Test in his 2005 paper in the <em>Journal of Economic Perspectives</em>. Kahneman and Tversky did not invent it. Kahneman used it to show what he called WYSIATI: “what you see is all there is.” The fast answer feels so complete that System 2 never checks it. In <em>Thinking, Fast and Slow</em> he wrote that more than half of the students tested at Harvard, MIT, and Princeton gave the 10-cent answer. That sentence is his summary of Frederick’s data; Frederick’s published table reports total scores on all three CRT items, not the bat-and-ball item alone, so the “more than half” figure is cited here as Kahneman’s report, not as an independent count.</p>
+
+<h2>Anchoring</h2>
+<p>In “Judgment under Uncertainty: Heuristics and Biases” (<em>Science</em>, 1974), Tversky and Kahneman reported a demonstration with a wheel of fortune. The wheel was arranged to stop only at 10 or 65. People were asked to say whether the percentage of African countries in the United Nations was higher or lower than that number, and then to estimate the percentage. The median estimates were 25 percent after a 10, and 45 percent after a 65. Subjects judged the wheel numbers uninformative, and the numbers still pulled the estimates toward them. Payoffs for accuracy did not remove the effect. That is an anchor: the first number you hear sets the range you think in, even when it has nothing to do with the question.</p>
+<p>Jeff was asked whether Gandhi was older or younger than 114 when he died, and then how old he was. He said younger, and guessed 80. Gandhi was 78. He was born on 2 October 1869 and was assassinated on 30 January 1948 in New Delhi, at Birla House, by a Hindu nationalist named Nathuram Godse, as he walked to evening prayers, less than six months after Indian independence.</p>
+<p>In Study 3 of Fritz Strack and Thomas Mussweiler, “Explaining the Enigmatic Anchoring Effect” (<em>Journal of Personality and Social Psychology</em>, 1997), implausible anchors still moved the estimates. People asked whether Gandhi died before or after age 140 guessed 67 on average. People asked whether he died before or after age 9 guessed 50. The appendix of that paper is the source of those two means. Jeff’s guess of 80 was close to the true age, and a little above it; a high anchor can nudge a guess upward even when you already know enough history to get near the mark.</p>
+
+<h2>The Linda Problem</h2>
+<p>The 1983 paper in <em>Psychological Review</em>, “Extensional Versus Intuitive Reasoning: The Conjunction Fallacy in Probability Judgment,” gave the error its name and its most famous story.</p>
+<p>Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy. As a student she was deeply concerned with issues of discrimination and social justice, and also participated in anti-nuclear demonstrations. Which is more likely?</p>
+<ol>
+<li>Linda is a bank teller.</li>
+<li>Linda is a bank teller and is active in the feminist movement.</li>
+</ol>
+<p>Jeff chose B, as about 85 percent of 142 undergraduates did in the most direct version of the problem, the one that showed only those two statements. Then he corrected to A. Option B is option A plus an extra condition. Every feminist bank teller is a bank teller, so B can never be more likely than A. In the version with all eight statements ranked, 89 percent of statistically naive students ranked the conjunction above its constituent. Training did not reliably remove the error.</p>
+<p>System 1 does not count. It asks which description sounds more like Linda, and B fits the story better. A richer story feels truer, even though every added detail makes it less likely.</p>
+<figure><img class="mid" src="print/kahneman_heuristics_figures/Kahneman_Tversky_A_Hundred_Lindas_Faria_2026-12-05.png" alt=""></figure>
+<p class="cap">A teaching count, not a measured sample. The 5 and 4 are for the picture. The rule does not depend on the particular numbers: B cannot exceed A.</p>
+<p>The same trap appears in a vivid forecast. “A storm hits the coast” is always more likely than “a storm hits the coast, the levee fails, and 10,000 people need shelter.” The detailed scenario feels more real, which is exactly why people overrate it. A story packed with detail feels more believable, but each added detail is one more thing that has to be true. Good investigators, and good damage assessors, check each detail separately rather than trusting how convincing the whole story sounds.</p>
+
+<h2>Availability</h2>
+<p>Availability means we judge how common something is by how easily examples come to mind. Vivid, dramatic, and recent events come to mind easily, so we think they happen more often than they do.</p>
+<p>In “Availability: A Heuristic for Judging Frequency and Probability” (<em>Cognitive Psychology</em>, 1973), Tversky and Kahneman asked people whether more English words start with K, or have K as their third letter. Most people said start with K, because words such as <em>kite</em> and <em>kitchen</em> are easy to think of. Words with K in third place, such as <em>make</em>, <em>like</em>, and <em>ask</em>, are in fact more common. They are just harder to search for in memory. (The original paper used several letters, not only K. The comparison is that first-letter examples are easier to retrieve, not that first-letter words are actually more frequent.)</p>
+<p>Over a typical year in the United States, which kills more people, tornadoes or extreme heat? Jeff said heat, which is right.</p>
+<figure><img class="short" src="print/kahneman_heuristics_figures/Kahneman_Tversky_Heat_and_Tornado_Fatalities_Faria_2026-12-05.png" alt=""></figure>
+<p class="cap">Official National Weather Service 30-year averages from the 81-year fatality list, 2025 edition: about 180 heat deaths a year, about 73 tornado deaths a year. These are Storm Data counts. The CDC, which the Weather Service names as the official source for cause of death, records still higher heat totals on death certificates.</p>
+<p>A tornado gives you a picture: the funnel, the flattened town, the footage. Heat gives you almost nothing to see. It kills quietly, often older people alone in hot rooms, and little of it makes the news. Because those deaths are hard to picture, they feel rare.</p>
+<p>Home fires, in public Red Cross accounts, are the nation’s most frequent disaster. A 6 October 2022 Red Cross press release says they account for most of the 60,000-plus disasters the Red Cross responds to each year in the United States. That overall pace is about one disaster response every eight minutes. The “every eight minutes” figure is for all of those responses, not for home fires alone; home fires make up most of them. This page uses only that public wording.</p>
+<p>Flood insurance follows the same fade of memory.</p>
+<figure><img class="short" src="print/kahneman_heuristics_figures/Kahneman_Tversky_Flood_Insurance_After_a_Flood_Faria_2026-12-05.png" alt=""></figure>
+<p class="cap">A teaching sketch of the pattern in Justin Gallagher, “Learning about an Infrequent Event,” <em>American Economic Journal: Applied Economics</em>, 2014, drawn from the author’s own 2014 summary. It is not a replot of his figure, and it does not assign a measured height to the spike.</p>
+<p>Gallagher studied flood-insurance take-up in 10,841 communities around 643 presidential-disaster floods, 1990–2007. Immediately after a flood, new policies spike. The reaction is temporary. In the author’s own summary, nine years after a flood there is no longer any evidence that the past flood still influences the decision to purchase insurance. The flood risk has not changed. Only the memory — or the mix of residents — has faded. An early telling of this lesson used “about 9 percent” for the jump. That figure was not confirmed in the author’s summary or in the open accounts consulted for this sheet, and it may have been a slip from “nine years.” The pattern kept here is the spike and the return to baseline by about year nine. Howard Kunreuther, at Wharton, spent decades showing the same broader pattern: people buy protection right after a disaster, when it is vivid, then drop it as the memory fades.</p>
+
+<h2>Loss Aversion, and the School of Thought</h2>
+<p>A coin flip: tails, you lose $100; heads, you win some amount. What is the smallest win that would make you take the bet? Jeff said $10,000. Most people, Kahneman found, want about $200, so a loss hurts roughly twice as much as an equal gain feels good. That ratio of about two to one is loss aversion, and it is a central part of prospect theory, “Prospect Theory: An Analysis of Decision under Risk” (<em>Econometrica</em>, 1979). It is a large part of the work behind Kahneman’s 2002 Nobel Prize in economics. Tversky died on 2 June 1996 and could not share it.</p>
+<p>In pure math, any prize above $100 makes the bet worth taking, because on average you come out ahead. At $101, after many flips, you would gain about 50 cents a flip. Still, almost nobody takes it, because the pain of losing outweighs the arithmetic. Jeff’s $10,000 may also have meant something simpler and reasonable: when you do not need the money, a coin flip is not worth the bother.</p>
+<p>The research program is called heuristics and biases, which Kahneman and Tversky started in the 1970s inside cognitive psychology. A heuristic is a mental shortcut, such as anchoring or availability. A bias is the predictable error that shortcut can cause. Their account of how people weigh gains and losses is prospect theory. The work then grew into behavioral economics. It challenged the old economics picture of people as perfectly rational calculators. Richard Thaler carried it into economics and won a Nobel in 2017. <em>Nudge</em>, by Thaler and Cass Sunstein (2008), put it into government policy. Kahneman’s <em>Thinking, Fast and Slow</em> (2011) is the most readable summary.</p>
+
+<div class="keep">
+<h2>Framing: The Best Example of the Evening</h2>
+<p>In “The Framing of Decisions and the Psychology of Choice” (<em>Science</em>, 1981), Tversky and Kahneman gave two groups the same choice about an unusual disease expected to kill 600 people.</p>
+<figure><img class="short" src="print/kahneman_heuristics_figures/Kahneman_Tversky_Asian_Disease_Problem_Faria_2026-12-05.png" alt=""></figure>
+<p class="cap">Problem 1, N = 152: 72 percent chose the sure option, A. Problem 2, N = 155: 78 percent chose the gamble, D. Tversky and Kahneman, <em>Science</em>, 1981. The two problems are arithmetically identical.</p>
+<p>Jeff spotted that both programs average 200 people saved: a one-in-three chance of saving 600 is also 200. Most people do not notice that. When the outcome is framed as lives saved, people play it safe. When it is framed as lives lost, they gamble to avoid a certain loss. That is the framing effect, and it comes straight from loss aversion: a sure loss hurts so much that people will take risks to escape it.</p>
+<p>The same shift appears in medicine, and this was the example Jeff called the best of the evening.</p>
+</div>
+<figure><img class="wide" src="print/kahneman_heuristics_figures/Kahneman_Tversky_Same_Surgery_Two_Frames_Faria_2026-12-05.png" alt=""></figure>
+<p class="cap">The centerpiece of the lesson. A short-term surgical outcome of 90 percent survival is a 10 percent chance of dying during the operation. McNeil, Pauker, Sox, and Tversky, <em>New England Journal of Medicine</em> 306, no. 21 (27 May 1982): 1259–1262. The 18 percent and 44 percent figures are Kahneman’s later summary of that study, used here with that attribution.</p>
+<p>Barbara J. McNeil, Stephen G. Pauker, Harold C. Sox, Jr., and Amos Tversky asked 238 ambulatory patients, 491 graduate students, and 424 physicians to imagine that they had lung cancer and to choose between surgery and radiation. Different groups received the same data framed as the probability of living or the probability of dying, and with the treatments identified or unidentified. In all three populations, surgery looked substantially more attractive relative to radiation when the problem was framed in terms of living rather than dying. Surgery carries a short-term operative risk; radiation does not. That contrast looms larger when it is stated as a 10 percent chance of dying during treatment, rather than as a 90 percent chance of living through it. Later writings, including Kahneman’s, summarize a central result this way: the share who favored radiation over surgery rose from 18 percent in the survival frame to 44 percent in the mortality frame.</p>
+<p>A surgery with a 90 percent survival rate sounds far better than one with 10 percent mortality, even though they are the same statistic. Once you have seen the figure, you will see the pattern in other choices: a “90 percent chance of keeping your home dry” is the same fact as a “10 percent chance the home floods,” and it does not feel the same.</p>
+
+<h2>Regression to the Mean</h2>
+<p>Jeff named this one himself. Kahneman used to lecture Israeli flight instructors on the value of praise. A seasoned instructor objected: after praise for a smooth landing, the next one was often worse; after a reprimand for a rough landing, the next one was often better. The instructors concluded that praise hurts and criticism helps.</p>
+<p>The cause was not the yelling. An unusually good or bad landing is partly luck, and luck evens out. The next try tends to be closer to the pilot’s usual standard either way. Improvement will usually follow a poor performance, and a drop will usually follow an outstanding one, even if the instructor says nothing at all.</p>
+<figure><img class="short" src="print/kahneman_heuristics_figures/Kahneman_Tversky_Regression_to_the_Mean_Landings_Faria_2026-12-05.png" alt=""></figure>
+<p class="cap">A teaching sketch of the flight-instructor story, not measured landings. The Sports Illustrated cover “jinx” is the same pattern: an athlete appears on the cover after an exceptional stretch, then performs closer to average.</p>
+<p>Kahneman told the story in <em>Thinking, Fast and Slow</em> and, more directly, in his Nobel biographical statement. The exact sentence, from <em>Les Prix Nobel 2002</em>, is:</p>
+<blockquote>
+<p>“Because we tend to reward others when they do well and punish them when they do badly, and because there is regression to the mean, it is part of the human condition that we are statistically punished for rewarding others and rewarded for punishing them.”</p>
+</blockquote>
+<p>After a record-bad storm season, almost any new program will be followed by a quieter year, and it will look as if the program worked. The season was extreme. Extreme seasons settle toward the average, with or without the program. The way to tell whether the program really worked is to compare it with a group that did not get the program, or with what a careful baseline would have predicted, rather than with the record-bad year itself.</p>
+
+<div class="keep">
+<h2>Two Questions</h2>
+<ol>
+<li>If you wanted people to act on a preparedness message, would you frame it as a gain or as a loss? Why?</li>
+<li>After a record-bad storm season, how can you tell whether a new preparedness program really worked, rather than watching a bad year settle back toward average? (A comparison group is one answer.)</li>
+</ol>
+</div>
+
+<div class="keep">
+<h2>Numbers That Were Checked</h2>
+<p>Every figure on the short page was checked against a named source. A few were tightened or qualified.</p>
+<ul>
+<li>The bat-and-ball puzzle is Frederick’s (2005), not a Kahneman and Tversky invention. The System 1 and System 2 labels come from Stanovich and West (2000).</li>
+<li>The wheel medians of 25 percent and 45 percent are from Tversky and Kahneman, <em>Science</em>, 1974. The Gandhi means of 67 and 50 are from Strack and Mussweiler, 1997, Study 3. Gandhi died at 78, on 30 January 1948.</li>
+<li>The Linda figure of about 85 percent is from the two-statement version with 142 undergraduates (Tversky and Kahneman, 1983).</li>
+<li>Heat and tornado deaths are the National Weather Service’s official 30-year averages in the 2025 edition of the 81-year list: about 180 and about 73 a year. That is a little more than twice, closer to two and a half times. The older shorthand “roughly twice” was close, but the official pair is the better one to keep.</li>
+<li>The flood-insurance pattern is Gallagher (2014), as summarized by the author in 2014: a spike after a presidential-disaster flood, and a return to baseline by about nine years. A “9 percent” jump was not confirmed and is not used here.</li>
+<li>The Red Cross “every eight minutes” figure is the public pace of all disaster responses; home fires make up most of them, and are called the nation’s most frequent disaster in the 2022 public release cited below.</li>
+<li>The Asian-disease percentages, 72 and 78, are from Tversky and Kahneman, <em>Science</em>, 1981, with samples of 152 and 155.</li>
+<li>The surgery framing study is McNeil, Pauker, Sox, and Tversky, <em>New England Journal of Medicine</em>, 1982. The 18 percent and 44 percent figures are Kahneman’s later summary of that study.</li>
+<li>The rewarding-and-punishing sentence is quoted from Kahneman’s Nobel biographical statement, 2002, not paraphrased.</li>
+</ul>
+</div>
+
+<div class="sources">
+<h2>Sources</h2>
+<p>Shane Frederick, “Cognitive Reflection and Decision Making,” <em>Journal of Economic Perspectives</em> 19, no. 4 (2005): 25–42. <a href="https://www.aeaweb.org/articles?id=10.1257/089533005775196732">https://www.aeaweb.org/articles?id=10.1257/089533005775196732</a></p>
+<p>Keith E. Stanovich and Richard F. West, “Individual Differences in Reasoning: Implications for the Rationality Debate?” <em>Behavioral and Brain Sciences</em> 23 (2000): 645–665.</p>
+<p>Amos Tversky and Daniel Kahneman, “Judgment under Uncertainty: Heuristics and Biases,” <em>Science</em> 185, no. 4157 (1974): 1124–1131. <a href="https://doi.org/10.1126/science.185.4157.1124">https://doi.org/10.1126/science.185.4157.1124</a></p>
+<p>Fritz Strack and Thomas Mussweiler, “Explaining the Enigmatic Anchoring Effect: Mechanisms of Selective Accessibility,” <em>Journal of Personality and Social Psychology</em> 73, no. 3 (1997): 437–446.</p>
+<p>Amos Tversky and Daniel Kahneman, “Extensional Versus Intuitive Reasoning: The Conjunction Fallacy in Probability Judgment,” <em>Psychological Review</em> 90, no. 4 (1983): 293–315. <a href="https://doi.org/10.1037/0033-295X.90.4.293">https://doi.org/10.1037/0033-295X.90.4.293</a></p>
+<p>Amos Tversky and Daniel Kahneman, “Availability: A Heuristic for Judging Frequency and Probability,” <em>Cognitive Psychology</em> 5 (1973): 207–232. <a href="https://doi.org/10.1016/0010-0285(73)90033-9">https://doi.org/10.1016/0010-0285(73)90033-9</a></p>
+<p>National Weather Service, Weather Related Fatality and Injury Statistics, 81-year list, 2025 edition, 30-year averages. <a href="https://www.weather.gov/hazstat/">https://www.weather.gov/hazstat/</a> and <a href="https://www.weather.gov/media/hazstat/81year_2025.pdf">https://www.weather.gov/media/hazstat/81year_2025.pdf</a></p>
+<p>Justin Gallagher, “Learning about an Infrequent Event: Evidence from Flood Insurance Take-Up in the United States,” <em>American Economic Journal: Applied Economics</em> 6, no. 3 (2014): 206–233. <a href="https://doi.org/10.1257/app.6.3.206">https://doi.org/10.1257/app.6.3.206</a>. Author’s 2014 summary: <a href="https://blogs.lse.ac.uk/usappblog/2014/08/25/homeowners-forget-about-past-floods-when-assessing-flood-risk-and-are-then-repeatedly-caught-unprepared-by-the-next-flood/">LSE USAPP, 25 August 2014</a>.</p>
+<p>American Red Cross, “Two minutes may be all you have to escape a home fire — the nation’s most frequent disaster,” 6 October 2022. <a href="https://www.redcross.org/about-us/news-and-events/press-release/2022/two-minutes-may-be-all-you-have-to-escape-a-home-fire.html">redcross.org press release</a></p>
+<p>Daniel Kahneman and Amos Tversky, “Prospect Theory: An Analysis of Decision under Risk,” <em>Econometrica</em> 47, no. 2 (1979): 263–291. <a href="https://doi.org/10.2307/1914185">https://doi.org/10.2307/1914185</a></p>
+<p>Amos Tversky and Daniel Kahneman, “The Framing of Decisions and the Psychology of Choice,” <em>Science</em> 211, no. 4481 (1981): 453–458. <a href="https://doi.org/10.1126/science.7455683">https://doi.org/10.1126/science.7455683</a></p>
+<p>Barbara J. McNeil, Stephen G. Pauker, Harold C. Sox, Jr., and Amos Tversky, “On the Elicitation of Preferences for Alternative Therapies,” <em>New England Journal of Medicine</em> 306, no. 21 (27 May 1982): 1259–1262. <a href="https://doi.org/10.1056/NEJM198205273062103">https://doi.org/10.1056/NEJM198205273062103</a></p>
+<p>Daniel Kahneman, Nobel biographical statement, in <em>Les Prix Nobel 2002</em>, ed. Tore Frängsmyr (Stockholm: Nobel Foundation, 2003). <a href="https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/">https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/</a></p>
+<p>Richard H. Thaler and Cass R. Sunstein, <em>Nudge</em> (New Haven: Yale University Press, 2008).</p>
+<p>Daniel Kahneman, <em>Thinking, Fast and Slow</em> (New York: Farrar, Straus and Giroux, 2011).</p>
+<p>The earlier pages in this thread: <a href="https://faria.jbf.com/topics/85-kahneman-tversky-the-first-evening/">the note of one evening</a>, <a href="https://faria.jbf.com/topics/120-peak-end-rule/">the peak-end rule</a>, and the <a href="https://faria.jbf.com/topics/138-logical-fallacies-and-kahneman-tversky-biases/">fallacies and biases path</a>.</p>
+</div>
+</body>
+</html>

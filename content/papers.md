@@ -126,6 +126,11 @@ Printed lessons and plates, grouped with the topic each one belongs to. The comp
 
 - [The Moon Illusion and the Orange Moon](/topics/144-the-moon-illusion-and-the-orange-moon/): [lesson PDF](/downloads/Moon_Illusion_and_Orange_Moon_Faria_Lesson_2026-12-04.pdf). The morning review, why the horizon Moon is not magnified by the air, the flattened-sky idea and two field tests, and why the low Moon looks orange: about 38 air masses at the true horizon, with dust and smoke as a deepening, not the main cause. Sources and the air-mass table are in the PDF.
 
+
+## 5 December 2026
+
+- [Kahneman and Tversky: Heuristics and Biases](/topics/145-kahneman-tversky-heuristics-and-biases/): [lesson PDF](/downloads/Kahneman_Tversky_Heuristics_and_Biases_Faria_Lesson_2026-12-05.pdf). The web page is the short lesson from the 4–5 December conversation, in the order the ideas were taught, with Jeff's answers. The PDF is the deep dive: the two systems and the bat-and-ball problem, anchoring, the Linda problem, availability, loss aversion, the school of thought, framing — with the 90 percent survival / 10 percent mortality surgery figure as the centerpiece — and regression to the mean. Sources and the checked numbers are in the PDF.
+
 ## Complete binder
 
 [Complete lessons binder (PDF)](/downloads/Franzen_Complete_Lessons_Binder.pdf). 458 pages. 72 topics and 37 papers, assembled before the later 8 November lessons. Those later pages, including Picard, Tycho, the mathematics lessons, and the historical lessons added with them, are on the site and are not in this file. The binder has not been rebuilt. The separate lesson PDFs on this page stay as they are.

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-labelledby="t d">
+<title id="t">Flood insurance after a flood</title>
+<desc id="d">Insurance take-up spikes after a community flood and returns to the old baseline by about nine years later, even though the flood risk has not changed.</desc>
+<rect width="1100" height="480" fill="#fbf8f2"/>
+<style>text { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }</style>
+<text x="550" y="40" font-size="24" fill="#7a4b1e" text-anchor="middle" font-weight="700">Flood Insurance After a Flood</text>
+<text x="550" y="68" font-size="16" fill="#6b645a" text-anchor="middle">A teaching sketch of Justin Gallagher's 2014 pattern, not a replot of his figure. The height of the spike is not shown as a measured percent.</text>
+<line x1="140" y1="380" x2="960" y2="380" stroke="#22201c" stroke-width="1"/>
+<line x1="140" y1="380" x2="140" y2="140" stroke="#22201c" stroke-width="1"/>
+<text x="124" y="148" font-size="13" fill="#6b645a" text-anchor="end">insurance</text>
+<text x="124" y="164" font-size="13" fill="#6b645a" text-anchor="end">take-up</text>
+<line x1="140" y1="340" x2="960" y2="340" stroke="#c4a574" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="968" y="344" font-size="12.5" fill="#6b645a" text-anchor="start">baseline</text>
+<line x1="303.3333333333333" y1="380" x2="303.3333333333333" y2="160" stroke="#e6dfd2" stroke-width="1"/>
+<text x="303.3333333333333" y="402" font-size="13" fill="#22201c" text-anchor="middle">flood year</text>
+<polyline points="180.0,340 241.66666666666666,340 303.3333333333333,180 365.0,197.77777777777777 426.66666666666663,215.55555555555554 488.3333333333333,233.33333333333331 550.0,251.11111111111111 611.6666666666667,268.8888888888889 673.3333333333333,286.66666666666663 735.0,304.44444444444446 796.6666666666666,322.22222222222223 858.3333333333334,340 920.0,340" fill="none" stroke="#7a4b1e" stroke-width="2.2"/>
+<circle cx="180.0" cy="340" r="3.2" fill="#7a4b1e"/>
+<text x="180.0" y="402" font-size="12.5" fill="#6b645a" text-anchor="middle">-2</text>
+<circle cx="241.66666666666666" cy="340" r="3.2" fill="#7a4b1e"/>
+<text x="241.66666666666666" y="402" font-size="12.5" fill="#6b645a" text-anchor="middle">-1</text>
+<circle cx="303.3333333333333" cy="180" r="3.2" fill="#7a4b1e"/>
+<circle cx="365.0" cy="197.77777777777777" r="3.2" fill="#7a4b1e"/>
+<text x="365.0" y="402" font-size="12.5" fill="#6b645a" text-anchor="middle">1</text>
+<circle cx="426.66666666666663" cy="215.55555555555554" r="3.2" fill="#7a4b1e"/>
+<circle cx="488.3333333333333" cy="233.33333333333331" r="3.2" fill="#7a4b1e"/>
+<text x="488.3333333333333" y="402" font-size="12.5" fill="#6b645a" text-anchor="middle">3</text>
+<circle cx="550.0" cy="251.11111111111111" r="3.2" fill="#7a4b1e"/>
+<circle cx="611.6666666666667" cy="268.8888888888889" r="3.2" fill="#7a4b1e"/>
+<text x="611.6666666666667" y="402" font-size="12.5" fill="#6b645a" text-anchor="middle">5</text>
+<circle cx="673.3333333333333" cy="286.66666666666663" r="3.2" fill="#7a4b1e"/>
+<circle cx="735.0" cy="304.44444444444446" r="3.2" fill="#7a4b1e"/>
+<text x="735.0" y="402" font-size="12.5" fill="#6b645a" text-anchor="middle">7</text>
+<circle cx="796.6666666666666" cy="322.22222222222223" r="3.2" fill="#7a4b1e"/>
+<circle cx="858.3333333333334" cy="340" r="3.2" fill="#7a4b1e"/>
+<text x="858.3333333333334" y="402" font-size="12.5" fill="#6b645a" text-anchor="middle">9</text>
+<circle cx="920.0" cy="340" r="3.2" fill="#7a4b1e"/>
+<text x="920.0" y="402" font-size="12.5" fill="#6b645a" text-anchor="middle">10</text>
+<text x="858.3333333333334" y="324" font-size="13.5" fill="#22201c" text-anchor="middle">by year 9, back to baseline</text>
+<text x="550" y="448" font-size="13.5" fill="#6b645a" text-anchor="middle">Gallagher, 2014: a spike after a presidential-disaster flood; by about year 9, back to baseline. A teaching sketch, not a replot.</text>
+</svg>
