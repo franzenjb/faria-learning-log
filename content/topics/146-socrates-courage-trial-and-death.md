@@ -27,7 +27,7 @@ Plato's *Laches* is a conversation with two generals about that very question. S
 
 Athens had lost the long war with Sparta in 404. The Thirty Tyrants, led in part by Critias — a man who had listened to Socrates — ruled briefly and bloodily. Democracy returned in 403. Socrates had also been close to Alcibiades, the dazzling and disastrous general. The formal charges, brought by Meletus, Anytus, and Lycon, were impiety and corrupting the youth. The political air around those charges is hard to miss, even though an amnesty covered the civil war itself.
 
-A jury of about 500 citizens — or 501; the sources do not settle the number — heard him in a single day. Plato has Socrates say that if thirty votes had gone the other way, he would have been acquitted (*Apology* 36a). The familiar tally of about 280 to 220 is a reconstruction from that margin, not a count preserved from the day. He compared himself to a gadfly on a large, sleepy horse. Asked for a penalty after the guilty vote, he first proposed the honor given to Olympic victors: free meals in the Prytaneum. He later offered a fine. The jury voted for death. Plato and Xenophon do not give the second-vote numbers. A much later writer, Diogenes Laertius, says eighty more jurors voted for death than had voted guilty. That figure cannot be checked.
+A jury of about 500 citizens — or 501; the sources do not settle the number — heard him in a single day. Plato has Socrates say that if thirty votes had gone the other way, he would have been acquitted (*Apology* 36a). The familiar tally of about 280 to 220 is a reconstruction from that margin, not a count preserved from the day. He compared himself to a gadfly on a large, sleepy horse. Asked for a penalty after the guilty vote, he first proposed the honor given to Olympic victors: free meals in the Prytaneum. He later offered a fine. The jury voted for death. Plato and Xenophon do not give the second-vote numbers. A much later writer, Diogenes Laertius, says eighty more jurors voted for death than had voted guilty. That figure cannot be checked.{{mn: Xenophon, *Memorabilia* 4.8.2. Diogenes Laertius, *Lives* 2.40–42.}}
 
 Jeff said he would soften — he would not have proposed free meals to a jury that had just convicted him.
 
@@ -45,13 +45,13 @@ In the *Phaedo* he drinks the hemlock. His last words, to Crito, are that a roos
 
 Jeff judged him courageous, by his own definition: Socrates knew the danger, and he chose the honorable act anyway.
 
-![Jacques-Louis David, The Death of Socrates, 1787. Oil on canvas. Metropolitan Museum of Art, New York, accession 31.45. Public domain, via Wikimedia Commons. The older seated man at the foot of the bed is usually identified as Plato, who, by the Phaedo's own account, was not in the room.](../../img/Death_of_Socrates_Jacques_Louis_David_1787_Metropolitan_Museum_31_45.jpg)
+![Jacques-Louis David, The Death of Socrates, 1787. Oil on canvas. Metropolitan Museum of Art, New York, accession 31.45. Public domain, via Wikimedia Commons. The older seated man at the foot of the bed is usually identified as Plato, who, by the Phaedo's own account, was not in the room.](../../img/Death_of_Socrates_Jacques_Louis_David_1787_Metropolitan_Museum_31_45.jpg){wide}
 
 ![Portrait bust of Socrates, Type A. Roman copy, about 50 CE, after a Greek original of about 380 BCE. National Archaeological Museum, Naples, inv. 6129. Photograph by Sailko, CC BY 3.0, via Wikimedia Commons.](../../img/Socrates_Type_A_Bust_National_Archaeological_Museum_Naples_MANN_6129.jpg)
 
 ## After him
 
-The pattern did not end in Athens. Galileo was tried in 1633 for teaching that the Earth moves. A direct citation comes in 1963. In the *Letter from Birmingham Jail*, Martin Luther King Jr. names Socrates three times. One of those lines uses Socrates' own image: the need for "nonviolent gadflies" to create a tension that can lift people "from the dark depths of prejudice and racism to the majestic heights of understanding and brotherhood."
+The pattern did not end in Athens. Galileo was tried in 1633 for teaching that the Earth moves. A direct citation comes in 1963. In the *Letter from Birmingham Jail*, Martin Luther King Jr. names Socrates three times.{{mn: Martin Luther King Jr., *Letter from Birmingham Jail*, 16 April 1963.}} One of those lines uses Socrates' own image: the need for "nonviolent gadflies" to create a tension that can lift people "from the dark depths of prejudice and racism to the majestic heights of understanding and brotherhood."
 
 ## Two questions
 

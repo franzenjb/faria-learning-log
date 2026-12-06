@@ -51,3 +51,12 @@ node build.mjs          # prints the topic, session and tag counts
 git add -A && git commit -m "Add session 2026-11-01" && git push
 ```
 Vercel rebuilds and publishes on push to `main`.
+
+## Tufte layout: margin notes and figure widths
+
+Pages use a Tufte book layout: the text column keeps its reading width and the spare window width is a right margin.
+
+- `{{sn: text}}` in a paragraph makes a numbered sidenote. `{{mn: text}}` makes an unnumbered margin note. Use them for sources, credits, definitions and short asides. Markdown links and emphasis work inside. Do not put `}}` inside a note. Below 760px a note folds into tap-to-reveal inline text.
+- Every figure caption sits in the margin beside its picture.
+- `![caption](img){wide}` spreads a figure across text and margin (caption below). `{full}` breaks out to nearly the full window, up to 70rem, for big paintings. `{col}` forces the text column. With no flag, large landscape photos and paintings go wide and tall portraits are narrowed.
+- Interactive lesson pages (`galileo`, `three-ways`, `noon-walk`) keep their own layout: `page(..., "plain")`.

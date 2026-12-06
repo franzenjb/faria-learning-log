@@ -17,9 +17,53 @@ function front(txt) {
   return [d, m[2]];
 }
 const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+// --- Tufte layout helpers -------------------------------------------------
+// Margin notes: write {{sn: text}} for a numbered sidenote, {{mn: text}} for an
+// unnumbered margin note. Both sit in the right margin on wide screens and fold
+// into tap-to-reveal inline text on narrow ones.
+// Figures: ![caption](img){wide} spreads into the margin, {full} breaks out to
+// nearly the full window, {col} keeps the text column. With no flag, large
+// landscape photos and paintings go wide and tall portraits are narrowed.
+let noteId = 0;
+const imgSize = src => {
+  try {
+    const f = path.join("public/img", path.basename(src.split("?")[0]));
+    const b = fs.readFileSync(f), ext = path.extname(f).toLowerCase();
+    if (ext === ".png") return [b.readUInt32BE(16), b.readUInt32BE(20)];
+    if (ext === ".jpg" || ext === ".jpeg") {
+      for (let i = 2; i < b.length - 9;) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const m = b[i + 1];
+        if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)];
+        i += 2 + b.readUInt16BE(i + 2);
+      }
+    }
+    if (ext === ".svg") { const v = b.toString("utf8", 0, 4000).match(/viewBox="[\d.\-]+[ ,]+[\d.\-]+[ ,]+([\d.]+)[ ,]+([\d.]+)"/); if (v) return [+v[1], +v[2]]; }
+  } catch (e) { /* unknown size: keep the text column */ }
+  return null;
+};
+const figClass = (src, flag) => {
+  if (flag) return flag === "col" ? "col" : flag;
+  const z = imgSize(src); if (!z) return "col";
+  const [w, h] = z, raster = !/\.svg(\?|$)/i.test(src);
+  if (raster && w / h >= 1.25 && w >= 1000) return "wide";
+  if (raster && w / h < 0.95) return "portrait";
+  return "col";
+};
+const figure = (alt, src, flag) => {
+  const c = figClass(src, flag), img = `<img src="${src}" alt="${alt}" loading="lazy">`, cap = `<figcaption>${alt}</figcaption>`;
+  // In the text-column forms the caption leads in the source so it can float into the margin.
+  return c === "wide" || c === "full" ? `<figure class="fig ${c}">${img}${cap}</figure>` : `<figure class="fig ${c}">${cap}${img}</figure>`;
+};
 function inline(s) {
   s = esc(s);
-  s = s.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, '<figure><img src="$2" alt="$1" loading="lazy"><figcaption>$1</figcaption></figure>');
+  s = s.replace(/\{\{(sn|mn):\s*([\s\S]*?)\}\}/g, (_, k, t) => {
+    const id = `note-${++noteId}`;
+    return k === "sn"
+      ? `<input type="checkbox" id="${id}" class="sn-toggle"><label for="${id}" class="sn-num" aria-label="Show note"></label><span class="sidenote">${t}</span>`
+      : `<input type="checkbox" id="${id}" class="sn-toggle"><label for="${id}" class="mn-mark" aria-label="Show note">⊕</label><span class="marginnote">${t}</span>`;
+  });
+  s = s.replace(/!\[([^\]]*)\]\(([^)]+)\)(?:\{(wide|full|col)\})?/g, (_, alt, src, flag) => figure(alt, src, flag));
   s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
   s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\*([^*]+)\*/g, "<em>$1</em>");
   return s;
@@ -27,10 +71,10 @@ function inline(s) {
 function md(src) {
   const out = []; let para = [], list = null, quote = [], table = [], callout = null;
   const flush = () => {
-    if (para.length) { const t = inline(para.join(" ")); out.push(t.startsWith("<figure>") ? t : `<p>${t}</p>`); para = []; }
+    if (para.length) { const t = inline(para.join(" ")); out.push(t.startsWith("<figure") ? t : `<p>${t}</p>`); para = []; }
     if (list) { out.push(`<${list.t}>${list.items.map(i => `<li>${inline(i)}</li>`).join("")}</${list.t}>`); list = null; }
     if (quote.length) { out.push(`<blockquote>${quote.map(l => l ? inline(l) : "").join("<br>").replace(/(<br>){2,}/g, "</p><p>")}</blockquote>`); quote = []; }
-    if (table.length) { const cells = r => r.replace(/^\||\|$/g, "").split("|").map(c => c.trim()); const rows = table.filter(r => !/^\|?\s*:?-{2,}/.test(r)); const [h, ...b] = rows; out.push(`<div class="table-wrap"><table><thead><tr>${cells(h).map(c => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${b.map(r => `<tr>${cells(r).map(c => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`); table = []; }
+    if (table.length) { const cells = r => r.replace(/^\||\|$/g, "").split("|").map(c => c.trim()); const rows = table.filter(r => !/^\|?\s*:?-{2,}/.test(r)); const [h, ...b] = rows; out.push(`<div class="table-wrap${cells(h).length >= 4 ? " wide" : ""}"><table><thead><tr>${cells(h).map(c => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${b.map(r => `<tr>${cells(r).map(c => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`); table = []; }
     if (callout) { out.push(`<aside class="callout">${callout.map(l => l ? inline(l) : "").join(" ")}</aside>`); callout = null; }
   };
   for (const raw of src.split("\n")) {
@@ -83,7 +127,7 @@ const bySession = s => [...freshOn(s), ...revisitedOn(s)];
 const revisitDays = t => sessions.filter(s => s.revisits.includes(t.slug));
 const fmtDate = s => new Date(s + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
 
-const page = (title, main, depth = 0) => {
+const page = (title, main, depth = 0, layout = "tufte") => {
   const r = depth ? "../".repeat(depth) : "./";
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} · Faria</title>
@@ -94,10 +138,10 @@ const page = (title, main, depth = 0) => {
 <script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
 <header class="bar"><a class="brand" href="${r}">✦ Faria</a><nav><a href="${r}sessions/">Days</a><a href="${r}tags/">Tags</a><a href="${r}review/">Review</a><a href="${r}papers/">Papers</a><a href="${r}decks/">Decks</a><a href="${r}search/">Search</a><button type="button" id="help-btn" class="icon-btn" aria-label="Help">?</button><button type="button" id="theme-btn" class="icon-btn" aria-label="Switch light or dark">◐</button>
 <span class="feedback-group" role="group" aria-label="Send feedback"><button type="button" class="feedback-btn feedback-up" data-feedback="up" title="I like it — send a compliment or idea" aria-label="Send positive feedback"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></button><button type="button" class="feedback-btn feedback-down" data-feedback="down" title="I like it, but… — send a gripe" aria-label="Send critical feedback"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 15.5a4.5 4.5 0 0 1 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></button></span></nav></header>
-<div class="text-size-bar"><span class="ts-a ts-a-sm" aria-hidden="true">A</span><label for="reading-size">Text size</label><input id="reading-size" type="range" min="85" max="150" step="5" value="100" aria-valuemin="85" aria-valuemax="150" aria-valuenow="100" aria-valuetext="100 percent"><span class="ts-a ts-a-lg" aria-hidden="true">A</span><output id="reading-size-out" for="reading-size" aria-live="polite">100%</output><button type="button" id="reading-size-reset" aria-label="Reset text size">Reset</button></div>
+<div class="text-size-bar${layout === "tufte" ? " tufte" : ""}"><span class="ts-a ts-a-sm" aria-hidden="true">A</span><label for="reading-size">Text size</label><input id="reading-size" type="range" min="85" max="150" step="5" value="100" aria-valuemin="85" aria-valuemax="150" aria-valuenow="100" aria-valuetext="100 percent"><span class="ts-a ts-a-lg" aria-hidden="true">A</span><output id="reading-size-out" for="reading-size" aria-live="polite">100%</output><button type="button" id="reading-size-reset" aria-label="Reset text size">Reset</button></div>
 <dialog id="help"><h2>How to use Faria</h2><p>Each lesson topic has its own page. <b>Days</b> lists each session. A lesson keeps the day it was first written. A later day can open it again, and the page says so. <b>Tags</b> groups topics by subject. <b>Review</b> lists every key fact as one line, good for a quick refresh. <b>Papers</b> lists the downloadable PDFs and plates. <b>Decks</b> opens the interactive presentations. <b>Search</b> looks through the full text of every page.</p><p>At the bottom of each topic you'll find related topics that share a tag.</p><h2>Who was the Abbé Faria?</h2><p>In Dumas's <i>The Count of Monte Cristo</i>, the Abbé Faria is the imprisoned priest who tunnels into Edmond Dantès's cell in the Château d'If and gives him a complete education. This log is named for him: the teacher in the next cell, with every lesson kept to study again.</p>
 <form method="dialog"><button>Close</button></form></dialog>
-<main>${main}</main><footer>Faria · a learning log</footer>
+<main class="${layout}">${main}</main><footer class="${layout}">Faria · a learning log</footer>
 <script>document.getElementById("help-btn").onclick=()=>document.getElementById("help").showModal();document.getElementById("theme-btn").onclick=()=>{const d=document.documentElement,n=(d.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark"?"light":"dark";d.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}}</script>
 <script src="${r}js/text-size.js" defer></script><script src="${r}js/feedback.js" defer></script><script src="${r}js/lightbox.js" defer></script></body></html>`;
 };
@@ -116,9 +160,9 @@ for (const t of topics) {
 ${related.length ? `<section class="related"><h2>Related topics</h2><ul class="cards">${related.map(o => card(o, "../../")).join("")}</ul></section>` : ""}${nav}`, 2));
 }
 // The interactive shares Faria's navigation, theme, text-size controls and feedback.
-write("galileo", page("Galileo's Moon Mountains", fs.readFileSync("public/galileo/lesson.html", "utf8"), 1));
-write("three-ways", page("One Spot, Three Addresses", fs.readFileSync("public/three-ways/lesson.html", "utf8"), 1));
-write("noon-walk", page("Noon Walks West", fs.readFileSync("public/noon-walk/lesson.html", "utf8"), 1));
+write("galileo", page("Galileo's Moon Mountains", fs.readFileSync("public/galileo/lesson.html", "utf8"), 1, "plain"));
+write("three-ways", page("One Spot, Three Addresses", fs.readFileSync("public/three-ways/lesson.html", "utf8"), 1, "plain"));
+write("noon-walk", page("Noon Walks West", fs.readFileSync("public/noon-walk/lesson.html", "utf8"), 1, "plain"));
 const dayLabel = s => {
   const fresh = freshOn(s), again = revisitedOn(s);
   return again.length ? `${fresh.length} new · ${again.length} revisited` : `${fresh.length} topics`;

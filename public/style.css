@@ -64,6 +64,61 @@ th{background:rgba(0,0,0,.06)}
 /* Commentary callout: rust rule, slightly darker cream. Not a quotation. */
 .callout{margin:1.2rem 0;padding:.75rem 1rem;border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--bg));border-radius:0 6px 6px 0}
 
+/* ---- Tufte book layout --------------------------------------------------
+   Text column stays at its old measure (about 40rem). The window's spare width
+   becomes a right margin for notes, captions and credits; figures may spread
+   into it ({wide}) or break out of it ({full}). Below 760px the margin folds
+   away: notes tap open inline and figures run the full column. */
+:root{--text:39.8rem;--gap:2.5rem;--mw:17rem}
+@media (min-width:1280px){:root{--gap:3rem;--mw:20rem}}
+@media (max-width:1079px){:root{--gap:1.75rem;--mw:13rem}}
+@media (max-width:759px){:root{--gap:0rem;--mw:0rem}}
+main.tufte{max-width:calc(var(--text) + var(--gap) + var(--mw) + 2.2rem)}
+main.tufte > :not(article),main.tufte > article > *{max-width:min(var(--text),calc(100% - var(--gap) - var(--mw)))}
+.text-size-bar.tufte{max-width:calc(var(--text) + var(--gap) + var(--mw) + 2.2rem);padding-right:calc(1.1rem + var(--gap) + var(--mw))}
+footer.tufte{max-width:calc(var(--text) + var(--gap) + var(--mw) + 2.2rem);margin:0 auto;padding-left:1.1rem;padding-right:1.1rem;text-align:left}
+main.tufte{counter-reset:sn}
+
+/* Margin notes and sidenotes */
+.sn-toggle{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0)}
+main.tufte .sidenote,main.tufte .marginnote{float:right;clear:right;position:relative;width:var(--mw);margin:.15rem calc(-1 * (var(--mw) + var(--gap))) .7rem 0;font-size:.8em;line-height:1.42;color:var(--muted);font-style:normal;text-align:left}
+main.tufte .sidenote a,main.tufte .marginnote a{color:var(--accent)}
+main.tufte blockquote .sidenote,main.tufte blockquote .marginnote,main.tufte .callout .sidenote,main.tufte .callout .marginnote{margin-right:calc(-1 * (var(--mw) + var(--gap) + 1rem))}
+.sn-num{counter-increment:sn;cursor:pointer}
+.sn-num::after{content:counter(sn);font-family:var(--sans);font-size:.62em;font-weight:700;vertical-align:super;line-height:0;color:var(--accent);padding:0 .1em 0 .12em}
+.sidenote::before{content:counter(sn);font-family:var(--sans);font-size:.78em;font-weight:700;vertical-align:super;line-height:0;color:var(--accent);margin-right:.35em}
+.mn-mark{display:none}
+.sn-toggle:focus-visible + label{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Figures: caption in the margin beside the picture */
+main.tufte figure.fig{margin:1.6rem 0}
+main.tufte figure.fig img{display:block;width:100%;height:auto;border-radius:3px}
+main.tufte figure.fig figcaption{float:right;clear:right;width:var(--mw);margin:0 calc(-1 * (var(--mw) + var(--gap))) .6rem 0;line-height:1.4;text-align:left}
+/* Wide: picture spreads across text and margin; caption drops below */
+main.tufte figure.fig.wide,main.tufte figure.fig.full{clear:both;max-width:none;width:100%}
+main.tufte figure.fig.wide figcaption,main.tufte figure.fig.full figcaption{float:none;width:auto;max-width:min(var(--text),100%);margin:.45rem 0 0}
+/* Full: picture breaks out to nearly the window, up to 70rem, centered on the window */
+main.tufte figure.fig.full{width:min(70rem,100vw - 3rem);margin-left:calc((100% - min(70rem,100vw - 3rem)) / 2)}
+/* Tall portraits are narrowed so they do not tower over the text */
+main.tufte figure.fig.portrait img{width:auto;max-width:100%;max-height:34rem;margin:0}
+main.tufte .table-wrap.wide{max-width:none;width:100%}
+
+@media (max-width:759px){
+  main.tufte figure.fig{display:flex;flex-direction:column}
+  main.tufte figure.fig figcaption{float:none;width:auto;margin:.4rem 0 0;order:2}
+  main.tufte figure.fig.full,main.tufte figure.fig.wide{width:100%;margin-left:0}
+  main.tufte figure.fig.portrait img{max-height:30rem}
+  main.tufte .sidenote,main.tufte .marginnote{display:none;float:none;width:auto;margin:.55rem 0 .65rem .4rem;padding:.1rem 0 .1rem .8rem;border-left:2px solid var(--accent);font-size:.84em}
+  main.tufte .sn-toggle:checked ~ .sidenote,main.tufte .sn-toggle:checked ~ .marginnote{display:block}
+  main.tufte blockquote .sidenote,main.tufte blockquote .marginnote,main.tufte .callout .sidenote,main.tufte .callout .marginnote{margin-right:0}
+  .mn-mark{display:inline;cursor:pointer;color:var(--accent);font-family:var(--sans);font-size:.85em;padding:0 .15em}
+  .text-size-bar.tufte{padding-right:.75rem}
+}
+@media print{
+  main.tufte .sidenote,main.tufte .marginnote{display:block;float:none;width:auto;margin:.4rem 0 .4rem 1rem;border-left:2px solid #999;padding-left:.6rem}
+  main.tufte figure.fig figcaption{float:none;width:auto;margin:.3rem 0 0}
+}
+
 /* Lightbox: enlarges lesson images and figures from the shared layout. */
 main img.js-lightbox,main svg.js-lightbox,main figure > svg.js-lightbox{cursor:zoom-in}
 main img.js-lightbox:focus-visible,main svg.js-lightbox:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

@@ -7,7 +7,7 @@ tags: [aristotle, plato, philosophy, classics, politics, kahneman]
 ---
 The whole quarrel is sitting on a wall in the Vatican. Raphael painted it between 1509 and 1511, in the Stanza della Segnatura of the Apostolic Palace. At the center of *The School of Athens*, Plato and Aristotle walk toward us under the arch.
 
-![Raphael, The School of Athens, fresco, 1509–1511, Stanza della Segnatura, Apostolic Palace, Vatican. Public domain, via Wikimedia Commons.](../../img/Raphael_School_of_Athens_1509-1511_Vatican.jpg)
+![Raphael, The School of Athens, fresco, 1509–1511, Stanza della Segnatura, Apostolic Palace, Vatican. Public domain, via Wikimedia Commons.](../../img/Raphael_School_of_Athens_1509-1511_Vatican.jpg){full}
 
 This page is the short lesson from a 6 December 2026 conversation. It follows the [Socrates session](../146-socrates-courage-trial-and-death/) of the day before, and sits beside [Aristotle: Master of Those Who Know](../126-aristotle-master-of-those-who-know/). The deep dive is the PDF.
 
@@ -39,9 +39,9 @@ In Benjamin Jowett's translation of Book IV, chapter 11: "the one class cannot o
 
 Jeff asked, "timocracy?" The word is built from the Greek *timē*, which means honor, and also worth or price — the assessed value of a thing.
 
-In Plato's *Republic* Book VIII, it means rule by honor-lovers, the Spartan warrior class. It is the first decline from his ideal city, which he calls aristocracy, the rule of the best. The chain then runs timocracy, oligarchy, democracy, tyranny. Each form rots into the next as people come to love the wrong thing: honor instead of wisdom, then money, then freedom without a limit. A short account of that cycle is already on [Socrates: The Gadfly of Athens](../124-socrates-gadfly-of-athens/).
+In Plato's *Republic* Book VIII, it means rule by honor-lovers, the Spartan warrior class.{{mn: Plato, *Republic* VIII, 545b (Jowett translation).}} It is the first decline from his ideal city, which he calls aristocracy, the rule of the best. The chain then runs timocracy, oligarchy, democracy, tyranny. Each form rots into the next as people come to love the wrong thing: honor instead of wisdom, then money, then freedom without a limit. A short account of that cycle is already on [Socrates: The Gadfly of Athens](../124-socrates-gadfly-of-athens/).
 
-Aristotle uses the same word differently. In the *Nicomachean Ethics*, Book VIII, chapter 10, "timocratic" is another name for polity. Here *timē* is a property assessment: those who meet the qualification count as equals. Its corrupt twin is democracy. In the *Politics* he prefers the name polity, which is the form already on the table above.
+Aristotle uses the same word differently. In the *Nicomachean Ethics*, Book VIII, chapter 10, "timocratic" is another name for polity. Here *timē* is a property assessment: those who meet the qualification count as equals. Its corrupt twin is democracy.{{mn: Aristotle, *Nicomachean Ethics* VIII.10, 1160a31–b21 (Ross translation).}} In the *Politics* he prefers the name polity, which is the form already on the table above.
 
 ![Plato's decline of the city, Republic Book VIII: aristocracy, timocracy, oligarchy, democracy, tyranny. Aristotle uses the same word, timocracy, as another name for polity, a constitution based on a property assessment.](../../img/Plato_Republic_VIII_Decline_of_the_City_Faria_2026-12-06.svg)
 
@@ -53,7 +53,7 @@ John Adams cited Aristotle in his *Defence of the Constitutions* (1787). The Ame
 
 Asked whether Aristotle, visiting America today, would say the middle is holding the city steady or thinning out, Jeff reached first for [Kahneman and Tversky](../145-kahneman-tversky-heuristics-and-biases/): "Kahneman would show me the heuristic behind whatever I said — it was probably wrong." The shortcuts most likely to bend this one are availability (news is built from vivid stories of struggle and excess), rosy retrospection (the past feels steadier than it was), and your own sample (the people you know are a small, unusual slice).
 
-Then do what Aristotle would do, and check the data. A Pew Research Center analysis published on 31 May 2024 found that the share of Americans living in middle-class households fell from 61 percent in 1971 to 51 percent in 2023. The upper-income share rose from 11 percent to 19 percent; the lower-income share rose from 27 percent to 30 percent. Thinner, but not simply poorer.
+Then do what Aristotle would do, and check the data. A Pew Research Center analysis published on 31 May 2024 found that the share of Americans living in middle-class households fell from 61 percent in 1971 to 51 percent in 2023.{{sn: Pew Research Center, ["The State of the American Middle Class,"](https://www.pewresearch.org/race-and-ethnicity/2024/05/31/the-state-of-the-american-middle-class/) 31 May 2024. Middle class means household income from two-thirds to double the median, after adjustment for household size.}} The upper-income share rose from 11 percent to 19 percent; the lower-income share rose from 27 percent to 30 percent. Thinner, but not simply poorer.
 
 ![Share of Americans living in middle-class households, 1971 and 2023. Middle 61 percent to 51 percent; lower-income 27 to 30; upper-income 11 to 19. Pew Research Center, 31 May 2024.](../../img/Pew_American_Middle_Class_Share_1971_2023_Faria_2026-12-06.svg)
 
