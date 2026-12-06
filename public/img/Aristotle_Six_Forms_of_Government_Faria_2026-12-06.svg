@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="t d">
+<title id="t">Aristotle's six forms of government</title>
+<desc id="d">Aristotle sorts governments by who rules and whether they rule for the common good or for themselves. The good forms are kingship, aristocracy, and polity. Their corrupt twins are tyranny, oligarchy, and democracy, which he uses for mob rule. The test is not how many rule, but for whom.</desc>
+<rect width="1100" height="620" fill="#fbf8f2"/>
+<style>text { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif; }</style>
+<text x="550" y="44" font-size="27" fill="#7a4b1e" text-anchor="middle" font-weight="700">Six Forms of Government</text>
+<text x="550" y="74" font-size="16.5" fill="#6b645a" text-anchor="middle">The test is not how many rule, but for whom they rule.</text>
+
+<!-- column heads -->
+<text x="70" y="130" font-size="15" fill="#6b645a">Who rules</text>
+<text x="430" y="130" font-size="15" fill="#7a4b1e" text-anchor="middle">For the common good</text>
+<text x="850" y="130" font-size="15" fill="#6b645a" text-anchor="middle">For themselves</text>
+<line x1="50" y1="148" x2="1050" y2="148" stroke="#c4a574" stroke-width="1.2"/>
+
+<!-- row 1: one -->
+<text x="70" y="210" font-size="18" fill="#22201c">One</text>
+<text x="430" y="200" font-size="22" fill="#7a4b1e" text-anchor="middle" font-weight="700">Kingship</text>
+<text x="430" y="226" font-size="14" fill="#6b645a" text-anchor="middle">a single ruler, for the city</text>
+<text x="850" y="200" font-size="22" fill="#22201c" text-anchor="middle" font-weight="700">Tyranny</text>
+<text x="850" y="226" font-size="14" fill="#6b645a" text-anchor="middle">a single ruler, for himself</text>
+<line x1="50" y1="252" x2="1050" y2="252" stroke="#e6dfd2" stroke-width="1"/>
+
+<!-- row 2: few -->
+<text x="70" y="314" font-size="18" fill="#22201c">The few</text>
+<text x="430" y="304" font-size="22" fill="#7a4b1e" text-anchor="middle" font-weight="700">Aristocracy</text>
+<text x="430" y="330" font-size="14" fill="#6b645a" text-anchor="middle">the best, for the city</text>
+<text x="850" y="304" font-size="22" fill="#22201c" text-anchor="middle" font-weight="700">Oligarchy</text>
+<text x="850" y="330" font-size="14" fill="#6b645a" text-anchor="middle">the rich, for the rich</text>
+<line x1="50" y1="356" x2="1050" y2="356" stroke="#e6dfd2" stroke-width="1"/>
+
+<!-- row 3: many -->
+<text x="70" y="418" font-size="18" fill="#22201c">The many</text>
+<text x="430" y="408" font-size="22" fill="#7a4b1e" text-anchor="middle" font-weight="700">Polity</text>
+<text x="430" y="434" font-size="14" fill="#6b645a" text-anchor="middle">a mixed rule, for the city</text>
+<text x="850" y="408" font-size="22" fill="#22201c" text-anchor="middle" font-weight="700">Democracy</text>
+<text x="850" y="434" font-size="14" fill="#6b645a" text-anchor="middle">mob rule, for the poor alone</text>
+<line x1="50" y1="460" x2="1050" y2="460" stroke="#c4a574" stroke-width="1"/>
+
+<text x="550" y="508" font-size="15.5" fill="#22201c" text-anchor="middle">Aristotle used &#8220;democracy&#8221; for the corrupt form of rule by the many.</text>
+<text x="550" y="532" font-size="15.5" fill="#22201c" text-anchor="middle">That is not how we ordinarily use the word today.</text>
+<text x="550" y="574" font-size="13.5" fill="#6b645a" text-anchor="middle">Politics, Books III and IV. The names follow ordinary English usage of the standard translations.</text>
+<text x="550" y="596" font-size="13.5" fill="#6b645a" text-anchor="middle">Polity is his word for the best workable mix of rule by the few and rule by the many.</text>
+</svg>

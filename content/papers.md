@@ -133,6 +133,10 @@ Printed lessons and plates, grouped with the topic each one belongs to. The comp
 
 - [Socrates: Courage, the Trial, and the Cup](/topics/146-socrates-courage-trial-and-death/): [lesson PDF](/downloads/Socrates_Courage_Trial_and_Death_Faria_Lesson_2026-12-05.pdf). The web page is the short lesson from the 5 December conversation, with Jeff's definitions of courage quoted. The PDF is the deep dive: the *Laches*, the trial and the votes with the sources named, the delay and the refusal to escape, the last words, David's *The Death of Socrates*, and King's three citations in the *Letter from Birmingham Jail*.
 
+## 6 December 2026
+
+- [Aristotle and Plato: Forms, Polity, and the Middle](/topics/147-aristotle-and-plato-forms-polity-and-the-middle/): [lesson PDF](/downloads/Aristotle_and_Plato_Forms_Polity_and_the_Middle_Faria_Lesson_2026-12-06.pdf). The web page is the short lesson from the 6 December conversation: Raphael's *School of Athens*, where truth lives, Aristotle's polity and the middle class, and Jeff's bridge to Kahneman — "I got mine and want to protect." The PDF is the deep dive, with the fresco and a detail of the two central figures, the six forms, the Pew figures, the checked quotations, and the sources.
+
 ## Complete binder
 
 [Complete lessons binder (PDF)](/downloads/Franzen_Complete_Lessons_Binder.pdf). 458 pages. 72 topics and 37 papers, assembled before the later 8 November lessons. Those later pages, including Picard, Tycho, the mathematics lessons, and the historical lessons added with them, are on the site and are not in this file. The binder has not been rebuilt. The separate lesson PDFs on this page stay as they are.
