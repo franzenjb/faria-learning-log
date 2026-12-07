@@ -45,7 +45,7 @@ Greek *epi* means "upon": a name put upon someone, or taken from someone. Both u
 
 The sandwich is named for John Montagu, 4th Earl of Sandwich (1718–1792). The gambling-table story is traditional, and not firmly documented. The name itself is not in doubt. *Boycott* comes from Charles Boycott, a land agent in County Mayo, Ireland, shunned in 1880 during the Land League campaign. *Algorithm* comes, through medieval Latin *algorismus*, from the name of the ninth-century Persian mathematician Muhammad ibn Musa al-Khwarizmi. *Silhouette* comes from Étienne de Silhouette, a French finance minister.
 
-On this site, the literary hook is close to home. Alexandre Dumas drew the teacher in *The Count of Monte Cristo* from a real man, the Goan priest José Custódio de Faria. The character carries the man's name. That is an eponym at work. The lesson on [the real Abbé Faria](../44-the-real-abbe-faria/) is the place to go further, and [Monte Cristo and Napoleon](../14-monte-cristo-and-napoleon/) sits beside it.
+On this site, the literary hook is close to home. Alexandre Dumas drew the teacher in *The Count of Monte Cristo* from a real man, the Goan priest José Custódio de Faria. The character carries the man's name. That is an eponym at work. The lesson on [the real Abbé Faria](../44-the-real-abbe-faria/) is the place to go further, and [Monte Cristo and Napoleon](../14-monte-cristo-and-napoleon/) sits beside it. A later example on this site is [Pollyanna](../151-pollyanna-the-glad-game/), a name from a 1913 children's novel that became a word for unrealistic optimism.
 
 Say it: EP-uh-nim. Memory hook: *epi*, upon, plus *onyma*.
 
