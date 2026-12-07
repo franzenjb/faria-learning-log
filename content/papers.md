@@ -137,6 +137,12 @@ Printed lessons and plates, grouped with the topic each one belongs to. The comp
 
 - [Aristotle and Plato: Forms, Polity, and the Middle](/topics/147-aristotle-and-plato-forms-polity-and-the-middle/): [lesson PDF](/downloads/Aristotle_and_Plato_Forms_Polity_and_the_Middle_Faria_Lesson_2026-12-06.pdf). The web page is the short lesson from the 6 December conversation: Raphael's *School of Athens*, where truth lives, Aristotle's polity and the middle class, the two senses of timocracy, and Jeff's bridge to Kahneman — "I got mine and want to protect." The PDF is the deep dive, with the fresco and a detail of the two central figures, the six forms, Plato's decline of the city, the Pew figures, the checked quotations, and the sources.
 
+## 7 December 2026
+
+- [Thomas Aquinas: Faith, Reason, and the Summa](/topics/148-thomas-aquinas-faith-reason-and-the-summa/): [lesson PDF](/downloads/Thomas_Aquinas_Faith_Reason_and_the_Summa_Faria_Lesson_2026-12-07.pdf). The web page is the short lesson: the article method, faith and reason as allies, and the straw. The PDF is the deep dive, with the life, the Five Ways, natural law, the two paintings, the checked quotations, and the sources.
+- [Erasmus: The Praise of Folly and the Humanist Middle Way](/topics/149-erasmus-praise-of-folly-and-the-humanist-middle-way/): [lesson PDF](/downloads/Erasmus_Praise_of_Folly_and_the_Humanist_Middle_Way_Faria_Lesson_2026-12-07.pdf). The web page is the short lesson. The PDF is the deep dive: the pun on More, the *Adages*, the Greek New Testament, the free will exchange with Luther, the egg saying checked, the paintings, and the sources.
+- [Martin Luther: The Theses, Worms, and the Reformation](/topics/150-martin-luther-theses-worms-and-the-reformation/): [lesson PDF](/downloads/Martin_Luther_Theses_Worms_and_the_Reformation_Faria_Lesson_2026-12-07.pdf). The web page is the short lesson. The PDF is the deep dive: the letter and the printings, the door debate, Worms and "Here I stand," the German Bible, the peasants and the Jews, Katharina von Bora, the paintings, and the sources.
+
 ## Complete binder
 
 [Complete lessons binder (PDF)](/downloads/Franzen_Complete_Lessons_Binder.pdf). 458 pages. 72 topics and 37 papers, assembled before the later 8 November lessons. Those later pages, including Picard, Tycho, the mathematics lessons, and the historical lessons added with them, are on the site and are not in this file. The binder has not been rebuilt. The separate lesson PDFs on this page stay as they are.

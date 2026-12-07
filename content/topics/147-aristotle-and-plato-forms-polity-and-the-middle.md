@@ -84,6 +84,7 @@ Plato points up. Aristotle's hand is level. The useful habit is to start from wh
 - [Aristotle: Master of Those Who Know](../126-aristotle-master-of-those-who-know/), the earlier life, method, and errors.
 - [Aristotle's Doctrine of the Mean](../127-aristotle-doctrine-of-the-mean/), the next stop in this conversation.
 - [Kahneman and Tversky: Heuristics and Biases](../145-kahneman-tversky-heuristics-and-biases/), the heuristics Jeff reached for before answering.
+- [Thomas Aquinas: Faith, Reason, and the Summa](../148-thomas-aquinas-faith-reason-and-the-summa/), who took Aristotle's habit of starting from what you can see and joined it to faith. [Erasmus](../149-erasmus-praise-of-folly-and-the-humanist-middle-way/) and [Martin Luther](../150-martin-luther-theses-worms-and-the-reformation/) follow.
 
 ## Key facts
 

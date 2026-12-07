@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-labelledby="t d">
+<title id="t">Thomas Aquinas, About 1225 to 1274</title>
+<desc id="d">A linear timeline of the life of Thomas Aquinas from his birth about 1225 to his death on 7 March 1274, including his Dominican vow, Paris and Cologne, the Summa Theologiae from 1265, and the day he stopped writing, 6 December 1273.</desc>
+<rect width="1100" height="480" fill="#fbf8f2"/>
+<text x="40" y="40" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="27" fill="#7a4b1e" text-anchor="start" font-weight="bold" font-style="normal">Thomas Aquinas, About 1225 to 1274</text>
+<text x="40" y="66" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="14.5" fill="#6b645a" text-anchor="start" font-weight="normal" font-style="normal">From Roccasecca to Fossanova, on a linear scale. Canonization (1323) and Doctor of the Church (1567) fall after the right edge.</text>
+<line x1="60" y1="252" x2="1040" y2="252" stroke="#7a4b1e" stroke-width="1.8"/>
+<line x1="160.0" y1="248" x2="160.0" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<text x="160.0" y="272" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1230</text>
+<line x1="360.0" y1="248" x2="360.0" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<line x1="560.0" y1="248" x2="560.0" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<text x="560.0" y="272" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1250</text>
+<line x1="760.0" y1="248" x2="760.0" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<line x1="960.0" y1="248" x2="960.0" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<text x="960.0" y="272" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1270</text>
+<line x1="60.0" y1="252" x2="60.0" y2="216" stroke="#c4a574" stroke-width="1"/>
+<circle cx="60.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="56.0" y="195" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="start" font-weight="bold" font-style="normal">About 1225</text>
+<text x="56.0" y="210" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="start" font-weight="normal" font-style="normal">Born, Roccasecca</text>
+<line x1="340.0" y1="252" x2="340.0" y2="288" stroke="#c4a574" stroke-width="1"/>
+<circle cx="340.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="340.0" y="308" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1239</text>
+<text x="340.0" y="323" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Studies in Naples</text>
+<line x1="440.0" y1="252" x2="440.0" y2="182" stroke="#c4a574" stroke-width="1"/>
+<circle cx="440.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="440.0" y="131" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">About 1244</text>
+<text x="440.0" y="146" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Joins the Dominicans;</text>
+<text x="440.0" y="161" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">family holds him</text>
+<text x="440.0" y="176" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">for nearly a year</text>
+<line x1="460.0" y1="252" x2="460.0" y2="322" stroke="#c4a574" stroke-width="1"/>
+<circle cx="460.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="460.0" y="342" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1245</text>
+<text x="460.0" y="357" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Paris, then</text>
+<text x="460.0" y="372" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Cologne with Albert</text>
+<line x1="680.0" y1="252" x2="680.0" y2="216" stroke="#c4a574" stroke-width="1"/>
+<circle cx="680.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="680.0" y="180" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1256</text>
+<text x="680.0" y="195" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Master of theology,</text>
+<text x="680.0" y="210" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Paris</text>
+<line x1="740.0" y1="252" x2="740.0" y2="288" stroke="#c4a574" stroke-width="1"/>
+<circle cx="740.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="740.0" y="308" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1259 to 1265</text>
+<text x="740.0" y="323" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Summa contra Gentiles</text>
+<line x1="860.0" y1="252" x2="860.0" y2="182" stroke="#c4a574" stroke-width="1"/>
+<circle cx="860.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="860.0" y="146" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1265</text>
+<text x="860.0" y="161" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Begins the Summa</text>
+<text x="860.0" y="176" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Theologiae, Rome</text>
+<line x1="920.0" y1="252" x2="920.0" y2="322" stroke="#c4a574" stroke-width="1"/>
+<circle cx="920.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="920.0" y="342" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1268 to 1272</text>
+<text x="920.0" y="357" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Second Paris regency</text>
+<line x1="1020.0" y1="252" x2="1020.0" y2="216" stroke="#c4a574" stroke-width="1"/>
+<circle cx="1020.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="1024.0" y="195" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="end" font-weight="bold" font-style="normal">6 Dec 1273</text>
+<text x="1024.0" y="210" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="end" font-weight="normal" font-style="normal">Stops writing: “straw”</text>
+<line x1="1040.0" y1="252" x2="1040.0" y2="288" stroke="#c4a574" stroke-width="1"/>
+<circle cx="1040.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="1044.0" y="308" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="end" font-weight="bold" font-style="normal">7 Mar 1274</text>
+<text x="1044.0" y="323" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="end" font-weight="normal" font-style="normal">Dies, Fossanova</text>
+<text x="40" y="462" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11.5" fill="#6b645a" text-anchor="start" font-weight="normal" font-style="normal">Dates before 1256 are approximate. The December 1273 experience is reported by his companion Reginald of Piperno and recorded in the canonization inquiry.</text>
+</svg>

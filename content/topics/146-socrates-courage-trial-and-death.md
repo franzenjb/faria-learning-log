@@ -67,6 +67,7 @@ He wrote nothing. The cup is what painters reach for. Jeff's test still fits the
 - [The full lesson (PDF)](/downloads/Socrates_Courage_Trial_and_Death_Faria_Lesson_2026-12-05.pdf): Jeff's definitions and the *Laches*, the trial and the votes with the sources named, the delay and the refusal to escape, the last words, David's painting, and King's three citations.
 - [Socrates: The Gadfly of Athens](../124-socrates-gadfly-of-athens/), the earlier life, method, and trial page.
 - [Why?: Questioning Authority from Socrates to Darwin](../125-why-questioning-authority-socrates-to-darwin/), the line that runs through Galileo.
+- [Thomas Aquinas](../148-thomas-aquinas-faith-reason-and-the-summa/), [Erasmus](../149-erasmus-praise-of-folly-and-the-humanist-middle-way/), and [Martin Luther](../150-martin-luther-theses-worms-and-the-reformation/), the next three names on that line, each with a page of their own.
 - [Kahneman and Tversky: Heuristics and Biases](../145-kahneman-tversky-heuristics-and-biases/), the same day's lesson on overconfidence.
 - [Delphi and the Oracle](../40-delphi-and-the-oracle/), on the sanctuary where Chaerephon asked his question.
 - Plato, in later public-domain translations: [*Apology*](https://www.gutenberg.org/ebooks/1656), [*Laches*](https://www.gutenberg.org/ebooks/1584), [*Crito*](https://www.gutenberg.org/ebooks/1657), and [*Phaedo*](https://www.gutenberg.org/ebooks/1658), at Project Gutenberg. Harold Fowler's Loeb *Phaedo*, with the plural "we owe," is on [Perseus](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Phaedo+118a).

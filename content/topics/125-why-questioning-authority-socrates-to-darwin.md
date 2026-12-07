@@ -36,6 +36,7 @@ The authority being questioned changes—the city, the Church, the sky, the livi
 - [Socrates: The Gadfly of Athens](../124-socrates-gadfly-of-athens/), the fuller entry on his life, the trial, and the cup.
 - [Bruno and Galileo](../23-bruno-and-galileo/) and [Galileo](../46-galileo/), on the telescope, the trial, and the legend of "And yet it moves."
 - [Copernicus, 1543](../22-copernicus-1543/), the book Galileo was defending.
+- Three of the names above now have pages of their own: [Thomas Aquinas](../148-thomas-aquinas-faith-reason-and-the-summa/), [Erasmus](../149-erasmus-praise-of-folly-and-the-humanist-middle-way/), and [Martin Luther](../150-martin-luther-theses-worms-and-the-reformation/). Socrates's trial is told at length in [Socrates: Courage, the Trial, and the Cup](../146-socrates-courage-trial-and-death/).
 - [Notes from Underground](../121-notes-from-underground/), another refusal to accept a finished system of reason.
 
 ## Key facts

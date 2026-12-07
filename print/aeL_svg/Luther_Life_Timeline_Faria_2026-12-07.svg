@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-labelledby="t d">
+<title id="t">Martin Luther, 1483 to 1546</title>
+<desc id="d">A linear timeline of Martin Luther from his birth in Eisleben on 10 November 1483 to his death there on 18 February 1546, with the monastery in 1505, the Theses in 1517, Worms and the Wartburg in 1521, the September Testament of 1522, his marriage in 1525, the whole German Bible in 1534, and On the Jews and Their Lies in 1543.</desc>
+<rect width="1100" height="480" fill="#fbf8f2"/>
+<text x="40" y="40" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="27" fill="#7a4b1e" text-anchor="start" font-weight="bold" font-style="normal">Martin Luther, 1483 to 1546</text>
+<text x="40" y="66" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="14.5" fill="#6b645a" text-anchor="start" font-weight="normal" font-style="normal">From Eisleben to Eisleben, on a linear scale. The Theses, Worms and the German Bible fall within five years.</text>
+<line x1="60" y1="252" x2="1040" y2="252" stroke="#7a4b1e" stroke-width="1.8"/>
+<line x1="168.88888888888889" y1="248" x2="168.88888888888889" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<text x="168.88888888888889" y="272" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1490</text>
+<line x1="324.44444444444446" y1="248" x2="324.44444444444446" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<text x="324.44444444444446" y="272" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1500</text>
+<line x1="480.0" y1="248" x2="480.0" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<text x="480.0" y="272" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1510</text>
+<line x1="635.5555555555555" y1="248" x2="635.5555555555555" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<line x1="791.1111111111111" y1="248" x2="791.1111111111111" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<text x="791.1111111111111" y="272" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1530</text>
+<line x1="946.6666666666666" y1="248" x2="946.6666666666666" y2="256" stroke="#d9cfbf" stroke-width="1"/>
+<text x="946.6666666666666" y="272" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1540</text>
+<line x1="60.0" y1="252" x2="60.0" y2="216" stroke="#c4a574" stroke-width="1"/>
+<circle cx="60.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="56.0" y="195" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="start" font-weight="bold" font-style="normal">10 Nov 1483</text>
+<text x="56.0" y="210" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="start" font-weight="normal" font-style="normal">Born, Eisleben</text>
+<line x1="402.22222222222223" y1="252" x2="402.22222222222223" y2="322" stroke="#c4a574" stroke-width="1"/>
+<circle cx="402.22222222222223" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="402.22222222222223" y="342" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1505</text>
+<text x="402.22222222222223" y="357" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Thunderstorm;</text>
+<text x="402.22222222222223" y="372" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">enters the monastery,</text>
+<text x="402.22222222222223" y="387" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Erfurt</text>
+<line x1="448.8888888888889" y1="252" x2="448.8888888888889" y2="216" stroke="#c4a574" stroke-width="1"/>
+<circle cx="448.8888888888889" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="448.8888888888889" y="195" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1508</text>
+<text x="448.8888888888889" y="210" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">To Wittenberg</text>
+<line x1="588.8888888888889" y1="252" x2="588.8888888888889" y2="148" stroke="#c4a574" stroke-width="1"/>
+<circle cx="588.8888888888889" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="588.8888888888889" y="112" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1517</text>
+<text x="588.8888888888889" y="127" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Disputation on Scholastic</text>
+<text x="588.8888888888889" y="142" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Theology (Sep); Theses (31 Oct)</text>
+<line x1="651.1111111111111" y1="252" x2="651.1111111111111" y2="288" stroke="#c4a574" stroke-width="1"/>
+<circle cx="651.1111111111111" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="651.1111111111111" y="308" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1521</text>
+<text x="651.1111111111111" y="323" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Worms (Apr);</text>
+<text x="651.1111111111111" y="338" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Wartburg (May)</text>
+<line x1="666.6666666666666" y1="252" x2="666.6666666666666" y2="216" stroke="#c4a574" stroke-width="1"/>
+<circle cx="666.6666666666666" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="666.6666666666666" y="180" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1522</text>
+<text x="666.6666666666666" y="195" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">September</text>
+<text x="666.6666666666666" y="210" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Testament</text>
+<line x1="713.3333333333334" y1="252" x2="713.3333333333334" y2="356" stroke="#c4a574" stroke-width="1"/>
+<circle cx="713.3333333333334" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="713.3333333333334" y="376" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1525</text>
+<text x="713.3333333333334" y="391" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Peasants&#x27; War tract;</text>
+<text x="713.3333333333334" y="406" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">marries Katharina</text>
+<line x1="853.3333333333334" y1="252" x2="853.3333333333334" y2="216" stroke="#c4a574" stroke-width="1"/>
+<circle cx="853.3333333333334" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="853.3333333333334" y="195" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="middle" font-weight="bold" font-style="normal">1534</text>
+<text x="853.3333333333334" y="210" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="normal">Whole German Bible</text>
+<line x1="993.3333333333334" y1="252" x2="993.3333333333334" y2="288" stroke="#c4a574" stroke-width="1"/>
+<circle cx="993.3333333333334" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="997.3333333333334" y="308" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="end" font-weight="bold" font-style="normal">1543</text>
+<text x="997.3333333333334" y="323" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="end" font-weight="normal" font-style="normal">On the Jews</text>
+<text x="997.3333333333334" y="338" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="end" font-weight="normal" font-style="normal">and Their Lies</text>
+<line x1="1040.0" y1="252" x2="1040.0" y2="182" stroke="#c4a574" stroke-width="1"/>
+<circle cx="1040.0" cy="252" r="4.5" fill="#7a4b1e"/>
+<text x="1044.0" y="161" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="13" fill="#22201c" text-anchor="end" font-weight="bold" font-style="normal">18 Feb 1546</text>
+<text x="1044.0" y="176" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#6b645a" text-anchor="end" font-weight="normal" font-style="normal">Dies, Eisleben</text>
+</svg>

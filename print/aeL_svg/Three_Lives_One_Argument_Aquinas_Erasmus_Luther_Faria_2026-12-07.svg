@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-labelledby="t d">
+<title id="t">Three Lives, One Argument: Aquinas, Erasmus and Luther on one scale</title>
+<desc id="d">Lifespans of Thomas Aquinas (about 1225 to 1274), Erasmus (1466 or 1469 to 1536) and Martin Luther (1483 to 1546) drawn on one scale from 1200 to 1560, with the Summa Theologiae, the printing press, The Praise of Folly in 1511, the Greek New Testament in 1516, the Ninety-five Theses in 1517, Worms in 1521 and the free will dispute of 1524 and 1525 marked.</desc>
+<rect width="1100" height="470" fill="#fbf8f2"/>
+<text x="40" y="40" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="27" fill="#7a4b1e" text-anchor="start" font-weight="bold" font-style="normal">Three Lives, One Argument</text>
+<text x="40" y="66" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="14.5" fill="#6b645a" text-anchor="start" font-weight="normal" font-style="normal">Lifespans on one scale, 1200 to 1560. Aquinas stands alone on the left; Erasmus and Luther overlap on the right.</text>
+<line x1="60" y1="412" x2="1040" y2="412" stroke="#7a4b1e" stroke-width="1.6"/>
+<line x1="60.0" y1="408" x2="60.0" y2="416" stroke="#d9cfbf" stroke-width="1"/>
+<text x="60.0" y="432" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1200</text>
+<line x1="196.11111111111111" y1="408" x2="196.11111111111111" y2="416" stroke="#d9cfbf" stroke-width="1"/>
+<text x="196.11111111111111" y="432" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1250</text>
+<line x1="332.22222222222223" y1="408" x2="332.22222222222223" y2="416" stroke="#d9cfbf" stroke-width="1"/>
+<text x="332.22222222222223" y="432" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1300</text>
+<line x1="468.3333333333333" y1="408" x2="468.3333333333333" y2="416" stroke="#d9cfbf" stroke-width="1"/>
+<text x="468.3333333333333" y="432" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1350</text>
+<line x1="604.4444444444445" y1="408" x2="604.4444444444445" y2="416" stroke="#d9cfbf" stroke-width="1"/>
+<text x="604.4444444444445" y="432" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1400</text>
+<line x1="740.5555555555555" y1="408" x2="740.5555555555555" y2="416" stroke="#d9cfbf" stroke-width="1"/>
+<text x="740.5555555555555" y="432" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1450</text>
+<line x1="876.6666666666666" y1="408" x2="876.6666666666666" y2="416" stroke="#d9cfbf" stroke-width="1"/>
+<text x="876.6666666666666" y="432" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1500</text>
+<line x1="1012.7777777777778" y1="408" x2="1012.7777777777778" y2="416" stroke="#d9cfbf" stroke-width="1"/>
+<text x="1012.7777777777778" y="432" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12" fill="#8a8278" text-anchor="middle" font-weight="normal" font-style="normal">1550</text>
+<line x1="740.5555555555555" y1="403" x2="740.5555555555555" y2="417" stroke="#7a4b1e" stroke-width="2"/>
+<text x="740.5555555555555" y="452" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12.5" fill="#6b645a" text-anchor="middle" font-weight="normal" font-style="italic">Printing press, Mainz, about 1450</text>
+<line x1="128.05555555555554" y1="150" x2="261.44444444444446" y2="150" stroke="#7a4b1e" stroke-width="5"/>
+<circle cx="128.05555555555554" cy="150" r="6" fill="#7a4b1e"/>
+<circle cx="261.44444444444446" cy="150" r="6" fill="#7a4b1e"/>
+<line x1="236.94444444444446" y1="150" x2="261.44444444444446" y2="150" stroke="#22201c" stroke-width="9"/>
+<text x="128.05555555555554" y="128" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="15.5" fill="#22201c" text-anchor="start" font-weight="bold" font-style="normal">Thomas Aquinas, about 1225 to 1274</text>
+<text x="128.05555555555554" y="184" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12.5" fill="#7a4b1e" text-anchor="start" font-weight="normal" font-style="normal">The thick mark is the Summa Theologiae, 1265 to 1274.</text>
+<text x="128.05555555555554" y="204" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12.5" fill="#6b645a" text-anchor="start" font-weight="normal" font-style="italic">Aristotle died in 322 BCE, about 1,500 years before Aquinas was born.</text>
+<line x1="786.8333333333334" y1="262" x2="974.6666666666666" y2="262" stroke="#7a4b1e" stroke-width="5"/>
+<circle cx="786.8333333333334" cy="262" r="6" fill="#7a4b1e"/>
+<circle cx="974.6666666666666" cy="262" r="6" fill="#7a4b1e"/>
+<text x="772.8333333333334" y="267" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="15.5" fill="#22201c" text-anchor="end" font-weight="bold" font-style="normal">Erasmus, 1466 or 1469 to 1536</text>
+<line x1="906.6111111111111" y1="256" x2="906.6111111111111" y2="238" stroke="#c4a574" stroke-width="1"/>
+<circle cx="906.6111111111111" cy="262" r="3.5" fill="#22201c"/>
+<text x="909.6111111111111" y="234" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12.5" fill="#7a4b1e" text-anchor="end" font-weight="normal" font-style="normal">Folly printed, 1511</text>
+<line x1="920.2222222222222" y1="256" x2="920.2222222222222" y2="216" stroke="#c4a574" stroke-width="1"/>
+<circle cx="920.2222222222222" cy="262" r="3.5" fill="#22201c"/>
+<text x="923.2222222222222" y="212" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12.5" fill="#7a4b1e" text-anchor="end" font-weight="normal" font-style="normal">Greek New Testament, 1516</text>
+<line x1="942.0" y1="256" x2="942.0" y2="194" stroke="#c4a574" stroke-width="1"/>
+<circle cx="942.0" cy="262" r="3.5" fill="#22201c"/>
+<text x="945.0" y="190" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12.5" fill="#7a4b1e" text-anchor="end" font-weight="normal" font-style="normal">Free will dispute, 1524 to 1525</text>
+<line x1="830.3888888888889" y1="330" x2="1001.8888888888889" y2="330" stroke="#7a4b1e" stroke-width="5"/>
+<circle cx="830.3888888888889" cy="330" r="6" fill="#7a4b1e"/>
+<circle cx="1001.8888888888889" cy="330" r="6" fill="#7a4b1e"/>
+<text x="816.3888888888889" y="335" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="15.5" fill="#22201c" text-anchor="end" font-weight="bold" font-style="normal">Martin Luther, 1483 to 1546</text>
+<line x1="922.9444444444445" y1="336" x2="922.9444444444445" y2="354" stroke="#c4a574" stroke-width="1"/>
+<circle cx="922.9444444444445" cy="330" r="3.5" fill="#22201c"/>
+<text x="919.9444444444445" y="368" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12.5" fill="#7a4b1e" text-anchor="end" font-weight="normal" font-style="normal">Ninety-five Theses, 1517</text>
+<line x1="933.8333333333334" y1="336" x2="933.8333333333334" y2="376" stroke="#c4a574" stroke-width="1"/>
+<circle cx="933.8333333333334" cy="330" r="3.5" fill="#22201c"/>
+<text x="930.8333333333334" y="390" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="12.5" fill="#7a4b1e" text-anchor="end" font-weight="normal" font-style="normal">Worms, 1521</text>
+<text x="40" y="456" font-family="'Liberation Serif','Iowan Old Style',Palatino,Georgia,serif" font-size="11.5" fill="#6b645a" text-anchor="start" font-weight="normal" font-style="normal">Aquinas&#x27;s birth year is approximate and Erasmus&#x27;s is disputed. Sources are in the lesson PDFs.</text>
+</svg>
