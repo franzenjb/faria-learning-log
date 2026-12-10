@@ -143,6 +143,10 @@ Printed lessons and plates, grouped with the topic each one belongs to. The comp
 - [Erasmus: The Praise of Folly and the Humanist Middle Way](/topics/149-erasmus-praise-of-folly-and-the-humanist-middle-way/): [lesson PDF](/downloads/Erasmus_Praise_of_Folly_and_the_Humanist_Middle_Way_Faria_Lesson_2026-12-07.pdf). The web page is the short lesson. The PDF is the deep dive: the pun on More, the *Adages*, the Greek New Testament, the free will exchange with Luther, the egg saying checked, the paintings, and the sources.
 - [Martin Luther: The Theses, Worms, and the Reformation](/topics/150-martin-luther-theses-worms-and-the-reformation/): [lesson PDF](/downloads/Martin_Luther_Theses_Worms_and_the_Reformation_Faria_Lesson_2026-12-07.pdf). The web page is the short lesson. The PDF is the deep dive: the letter and the printings, the door debate, Worms and "Here I stand," the German Bible, the peasants and the Jews, Katharina von Bora, the paintings, and the sources.
 
+## 10 December 2026
+
+- [Ambassador M. Osman Siddique: Leaps of Faith, from Dhaka to Fiji](/topics/152-osman-siddique-leaps-of-faith-dhaka-to-fiji/): [lesson PDF](/downloads/Osman_Siddique_Leaps_of_Faith_Dhaka_to_Fiji_Faria_Lesson_2026-12-10.pdf). The web page is the short lesson from the 10 December conversation: the two-book oath of 1999, the Black Night of 1971, Bloomington and Herman B Wells, and the Fiji coup of 2000, with a timeline and a map of four places. Jeff's notes on the memoir and Clinton's foreword will be added later. The PDF is the deep dive: the family, the business years, the oath and the "first Muslim ambassador" claim, the coup day by day, the Clinton trip, the checked claims, and the sources.
+
 ## Complete binder
 
 [Complete lessons binder (PDF)](/downloads/Franzen_Complete_Lessons_Binder.pdf). 458 pages. 72 topics and 37 papers, assembled before the later 8 November lessons. Those later pages, including Picard, Tycho, the mathematics lessons, and the historical lessons added with them, are on the site and are not in this file. The binder has not been rebuilt. The separate lesson PDFs on this page stay as they are.
